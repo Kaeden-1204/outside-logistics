@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>A · Control Tower · Services</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0D0B}
+a{color:#8CC63F}a:hover{color:#B5E07A}
+.wrap{max-width:1320px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.mono{font-family:'IBM Plex Mono',monospace}
+</style>
+</helmet>
+<div style="background: #0A0D0B; color: #F2F1EC; font-family: 'IBM Plex Sans', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="AHeader" active="services" hint-size="100%,73px"></dc-import>
+
+<section style="border-bottom: 1px solid #1C231E">
+<div class="wrap" style="padding-top: 112px; padding-bottom: 72px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: end">
+<div style="flex: 2 1 560px">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">SERVICES · 08</p>
+<h1 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: clamp(2.75rem, 6vw, 5.2rem); line-height: 0.95; letter-spacing: -0.02em; margin: 24px 0 0">Eight services. <span style="color: #8CC63F">One channel.</span></h1>
+</div>
+<p style="flex: 1 1 320px; margin: 0; color: #C7CCC8">Take one stage or the whole line. Every service plugs into the same control tower, so nothing falls between siding, rail, port and ship.</p>
+</div>
+</section>
+
+<section aria-label="All services" style="padding: 24px 0 120px">
+<div class="wrap">
+<ol style="list-style: none; margin: 0; padding: 0">
+<sc-for list="{{services}}" as="s" hint-placeholder-count="8">
+<li style="border-bottom: 1px solid #1C231E; position: relative">
+<a href="#" style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; padding: 32px 0; text-decoration: none; color: {{s.fg}}; background: {{s.bg}}">
+<span class="mono" style="width: 48px; font-size: 14px; color: {{s.num}}; padding-left: {{s.pad}}">{{s.n}}</span>
+<span style="flex: 1 1 380px; font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: clamp(1.4rem, 2.4vw, 2rem); line-height: 1.15">{{s.title}}</span>
+<span style="flex: 1 1 340px; font-size: 15px; color: {{s.sub}}">{{s.line}}</span>
+<span aria-hidden="true" style="width: 48px; height: 48px; border: 1px solid {{s.ring}}; display: flex; align-items: center; justify-content: center; font-size: 18px; margin-right: {{s.pad}}">→</span>
+</a>
+<sc-if value="{{s.hover}}" hint-placeholder-val="{{ false }}">
+<div aria-hidden="true" style="position: absolute; left: 40%; top: -64px; width: 240px; height: 170px; background: #121714; border: 1px solid #8CC63F; display: flex; align-items: flex-end; padding: 14px; box-sizing: border-box; z-index: 2"><span class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: #8C958E">HOVER IMAGE · SHIPLOADER AT BERTH</span></div>
+</sc-if>
+</li>
+</sc-for>
+</ol>
+<p class="mono" style="margin: 24px 0 0; font-size: 12px; color: #8C958E">Row 05 shown in its hover state. The image follows the pointer on desktop only.</p>
+</div>
+</section>
+
+<section style="background: #0D110E; border-top: 1px solid #1C231E; padding: 104px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 520px">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">NOT SURE WHERE TO START?</p>
+<h2 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: clamp(2rem, 4vw, 3.25rem); line-height: 1.05; letter-spacing: -0.02em; margin: 16px 0 0">Tell us the cargo. We'll map the channel.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="AContact.dc.html" style="background: #8CC63F; color: #0A0D0B; text-decoration: none; font-weight: 600; padding: 16px 24px; border-radius: 2px">Start a project →</a>
+<a href="#" style="border: 1px solid #3A443C; color: #F2F1EC; text-decoration: none; font-weight: 500; padding: 16px 24px; border-radius: 2px">Download company profile (PDF)</a>
+</div>
+</div>
+</section>
+
+<dc-import name="AFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2600}}'>
+class Component extends DCLogic {
+renderVals() {
+const rows = [
+['Integrated channel design','Algorithmic models take the as-is and design the best to-be for the whole mine-to-vessel chain.'],
+['Siding design, stockpile and train loading','Siding layout and operations shaped around maintenance windows, neighbouring lines and rolling-stock cycles.'],
+['Cross-border rail and port integration','Seamless hand-over from cross-border railways and ports, with several customers’ loads consolidated on one train.'],
+['Train off-loading and port stockpile','Tippler and off-load planning, stockpile sequencing and blending at the terminal.'],
+['Vessel chartering and stevedoring','Chartering, stevedoring and loading timed to your laycan, so the ship meets the stockpile.'],
+['Clearing, forwarding and SARS customs','Documents, duties and clearances handled before the cargo reaches the quay.'],
+['AI-driven railway technology','Models and tools that predict delays and keep every role player on the same KPIs.'],
+['Commodity trading and financing','Trade and finance arrangements that move with the cargo, structured with approved partners.']
+];
+const services = rows.map(([title, line], i) => {
+const h = i === 4;
+return { n: '0' + (i + 1), title, line, hover: h, bg: h ? '#121714' : 'transparent', fg: '#F2F1EC', num: h ? '#8CC63F' : '#8C958E', sub: h ? '#C7CCC8' : '#8C958E', ring: h ? '#8CC63F' : '#2E3830', pad: h ? '20px' : '0px' };
+});
+return { services };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>A · Control Tower · About</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0D0B}
+a{color:#8CC63F}a:hover{color:#B5E07A}
+.wrap{max-width:1320px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.mono{font-family:'IBM Plex Mono',monospace}
+.h2{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;font-size:clamp(2rem,4vw,3.25rem);line-height:1.05;letter-spacing:-.02em;margin:16px 0 0}
+</style>
+</helmet>
+<div style="background: #0A0D0B; color: #F2F1EC; font-family: 'IBM Plex Sans', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="AHeader" active="about" hint-size="100%,73px"></dc-import>
+
+<section style="border-bottom: 1px solid #1C231E">
+<div class="wrap" style="padding-top: 112px; padding-bottom: 96px">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">ABOUT OUTSIDE LOGISTICS</p>
+<h1 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: clamp(2.5rem, 5.2vw, 4.6rem); line-height: 1; letter-spacing: -0.02em; margin: 24px 0 0; max-width: 1100px">Experience from running the line at record scale, <span style="color: #8CC63F">now working for your tonnage.</span></h1>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 72px">
+<div style="border: 1px solid #1C231E; padding: 40px; background: #0D110E">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8C958E">OUR MISSION</p>
+<h2 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: 26px; line-height: 1.2; margin: 16px 0">A seamless, efficient, cost-effective route to market.</h2>
+<p style="margin: 0; color: #C7CCC8">We design and run rail and port solutions with the best tools and methods available, so logistics across South Africa, SADC and the continent is transparent and efficient.</p>
+</div>
+<div style="padding: 40px; background: #8CC63F; color: #0A0D0B">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em">OUR GOAL</p>
+<h2 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: 32px; line-height: 1.15; margin: 16px 0 0">The most efficient and reliable route to market for every commodity we move.</h2>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 120px 0; border-bottom: 1px solid #1C231E">
+<div class="wrap">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">EXPERIENCE</p>
+<h2 class="h2">Not theorists. Trailblazers.</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #1C231E; border: 1px solid #1C231E; margin-top: 56px">
+<sc-for list="{{exp}}" as="e" hint-placeholder-count="4">
+<article style="background: #0A0D0B; padding: 36px 28px 40px">
+<p class="mono" style="margin: 0; font-size: 64px; line-height: 1; color: transparent; -webkit-text-stroke: 1px #8CC63F">{{e.n}}</p>
+<h3 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: 22px; margin: 24px 0 10px">{{e.title}}</h3>
+<p style="margin: 0; font-size: 15px; color: #8C958E">{{e.body}}</p>
+</article>
+</sc-for>
+</div>
+<p style="margin: 40px 0 0; max-width: 720px; color: #C7CCC8">You deal with one accountable contact from the first call to the final vessel.</p>
+</div>
+</section>
+
+<section style="padding: 120px 0; border-bottom: 1px solid #1C231E">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px">
+<div>
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">EXPERTISE · RAIL</p>
+<ul style="list-style: none; margin: 24px 0 0; padding: 0; border-top: 1px solid #1C231E">
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Channel and timetable design</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Siding layout and loading</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Wagon and locomotive fleet planning</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Cross-border interchange</li>
+</ul>
+</div>
+<div>
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">EXPERTISE · PORT AND MARITIME</p>
+<ul style="list-style: none; margin: 24px 0 0; padding: 0; border-top: 1px solid #1C231E">
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Terminal off-load and stockpiling</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Vessel chartering and stevedoring</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Clearing, forwarding and customs</li>
+<li style="padding: 14px 0; border-bottom: 1px solid #1C231E">Laycan and berth planning</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section style="padding: 96px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: start">
+<dl class="mono" style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 12px 32px; font-size: 14px">
+<dt style="color: #8C958E">COMPANY</dt><dd style="margin: 0">Outside Logistics (Pty) Ltd</dd>
+<dt style="color: #8C958E">REG. NO.</dt><dd style="margin: 0">2025/291309/07</dd>
+<dt style="color: #8C958E">HEAD OFFICE</dt><dd style="margin: 0">63 Main Road, Claremont, Cape Town, 7708</dd>
+<dt style="color: #8C958E">INFO OFFICER</dt><dd style="margin: 0">[Name, per POPIA]</dd>
+</dl>
+<a href="#" style="background: #8CC63F; color: #0A0D0B; text-decoration: none; font-weight: 600; padding: 16px 24px; border-radius: 2px">Download company profile (PDF, 2 MB)</a>
+</div>
+</section>
+
+<dc-import name="AFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2950}}'>
+class Component extends DCLogic {
+renderVals() {
+const exp = [
+['01','Rail at national scale','Executive experience inside the national freight rail operator.'],
+['02','Ports and terminals','Bulk terminals, stockpiles, stevedoring and vessel loading.'],
+['03','Cross-border corridors','SADC rail and port interchange, Copperbelt to coast.'],
+['04','Channel design','Modelling the best to-be chain from siding to ship.']
+].map(([n, title, body]) => ({ n, title, body }));
+return { exp };
+}
+}
+</script>
+</body>
+</html>

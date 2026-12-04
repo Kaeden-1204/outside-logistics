@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>A · Control Tower · Industries</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0D0B}
+a{color:#8CC63F}a:hover{color:#B5E07A}
+.wrap{max-width:1320px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.mono{font-family:'IBM Plex Mono',monospace}
+</style>
+</helmet>
+<div style="background: #0A0D0B; color: #F2F1EC; font-family: 'IBM Plex Sans', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="AHeader" active="industries" hint-size="100%,73px"></dc-import>
+
+<section style="border-bottom: 1px solid #1C231E">
+<div class="wrap" style="padding-top: 112px; padding-bottom: 64px">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">INDUSTRIES · 04 FAMILIES · 22 COMMODITIES</p>
+<h1 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: clamp(2.75rem, 6vw, 5.2rem); line-height: 0.95; letter-spacing: -0.02em; margin: 24px 0 0; max-width: 1000px">If it moves by rail and ship, <span style="color: #8CC63F">we route it.</span></h1>
+<nav aria-label="Jump to family" style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 48px">
+<sc-for list="{{families}}" as="f" hint-placeholder-count="4"><a href="#{{f.id}}" class="mono" style="border: 1px solid #2E3830; color: #F2F1EC; text-decoration: none; font-size: 13px; padding: 12px 16px; border-radius: 2px">{{f.n}} &nbsp;{{f.name}}</a></sc-for>
+</nav>
+</div>
+</section>
+
+<sc-for list="{{families}}" as="f" hint-placeholder-count="4">
+<section id="{{f.id}}" style="border-bottom: 1px solid #1C231E; padding: 96px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px; flex-direction: {{f.dir}}">
+<figure style="flex: 1 1 460px; margin: 0; aspect-ratio: 3 / 2; background: #121714; border: 1px solid #1C231E; display: flex; align-items: flex-end; padding: 18px; box-sizing: border-box"><figcaption class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: #8C958E">{{f.photo}}</figcaption></figure>
+<div style="flex: 1 1 460px; min-width: 0">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">FAMILY {{f.n}}</p>
+<h2 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: clamp(2rem, 3.4vw, 3rem); line-height: 1.05; letter-spacing: -0.02em; margin: 16px 0 24px">{{f.name}}</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px">
+<sc-for list="{{f.items}}" as="c" hint-placeholder-count="6"><span style="border: 1px solid #2E3830; font-size: 14px; padding: 6px 14px; border-radius: 999px">{{c}}</span></sc-for>
+</div>
+<p class="mono" style="margin: 0 0 12px; font-size: 12px; letter-spacing: 0.14em; color: #8C958E">WHAT MATTERS WHEN WE MOVE IT</p>
+<ul style="margin: 0 0 32px; padding: 0; list-style: none; border-top: 1px solid #1C231E">
+<li style="padding: 12px 0; border-bottom: 1px solid #1C231E; color: #C7CCC8">[Handling point confirmed with the client]</li>
+<li style="padding: 12px 0; border-bottom: 1px solid #1C231E; color: #C7CCC8">[Handling point confirmed with the client]</li>
+</ul>
+<a href="AContact.dc.html" style="background: #8CC63F; color: #0A0D0B; text-decoration: none; font-weight: 600; font-size: 15px; padding: 15px 22px; border-radius: 2px; display: inline-block">Move your {{f.lower}} with us →</a>
+</div>
+</div>
+</section>
+</sc-for>
+
+<dc-import name="AFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3600}}'>
+class Component extends DCLogic {
+renderVals() {
+const families = [
+{ id: 'mining-minerals', name: 'Mining and minerals', lower: 'ore and minerals', photo: 'PHOTO · ORE TRAIN AT A NORTHERN CAPE SIDING', items: ['Iron ore','Coal','Manganese','Chrome','Magnetite','Copper','Cobalt','Lithium'] },
+{ id: 'bulk-industrial', name: 'Bulk and industrial', lower: 'bulk and industrial cargo', photo: 'PHOTO · STEEL COIL ON FLAT WAGONS', items: ['Cement and lime','Steel','Automotive','Containers'] },
+{ id: 'energy-chemicals', name: 'Energy and chemicals', lower: 'fuel and chemicals', photo: 'PHOTO · TANK WAGONS AT A FUEL DEPOT', items: ['Fuel, domestic and cross-border','Chemicals'] },
+{ id: 'agri-fmcg', name: 'Agriculture and FMCG', lower: 'agri and FMCG cargo', photo: 'PHOTO · GRAIN LOADING AT A SILO', items: ['Timber','Maize and wheat','Barley','Malt','Hops','Fruit','FMCG','Paper'] }
+].map((f, i) => ({ ...f, n: '0' + (i + 1), dir: i % 2 ? 'row-reverse' : 'row' }));
+return { families };
+}
+}
+</script>
+</body>
+</html>

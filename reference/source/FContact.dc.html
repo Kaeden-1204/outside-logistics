@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>F · Ore Route · Contact</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0D0B}
+a{color:#8CC63F}a:hover{color:#B5E07A}
+.wrap{max-width:1320px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.mono{font-family:'IBM Plex Mono',monospace}
+.lb{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:500}
+.in{background:#0A0D0B;border:1px solid #3A443C;color:#F2F1EC;font:inherit;font-weight:400;font-size:16px;padding:13px 14px;border-radius:2px;min-height:48px;box-sizing:border-box;width:100%}
+</style>
+</helmet>
+<div style="background: #0A0D0B; color: #F2F1EC; font-family: 'IBM Plex Sans', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="FHeader" active="contact" hint-size="100%,73px"></dc-import>
+
+<section style="border-bottom: 1px solid #1C231E">
+<div class="wrap" style="padding-top: 96px; padding-bottom: 56px">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">CONTACT</p>
+<h1 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: clamp(2.75rem, 6vw, 5rem); line-height: 0.95; letter-spacing: -0.02em; margin: 20px 0 20px">Let's build your <span style="color: #8CC63F">channel.</span></h1>
+<p style="margin: 0; color: #C7CCC8; max-width: 560px">Tell us your tonnage, origin and destination. We come back with a first pit-to-port view within one business day.</p>
+</div>
+</section>
+
+<section style="padding: 72px 0 120px">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: start">
+<form ref="{{setForm}}" novalidate onSubmit="{{noSubmit}}" style="flex: 999 1 560px; min-width: 0; border: 1px solid #1C231E; background: #0D110E; padding: 40px; position: relative" aria-label="Enquiry form">
+<sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+<div style="padding: 24px 0">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8C958E">YOUR REFERENCE</p>
+<p class="mono" style="margin: 12px 0 24px; font-size: 44px; color: #8CC63F; line-height: 1">{{ref}}</p>
+<h2 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: 28px; margin: 0 0 12px">Thank you. Your enquiry is in.</h2>
+<p style="margin: 0 0 28px; color: #C7CCC8">We've emailed you a copy. Expect a reply within one business day; quote your reference if you call.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="FHome.dc.html#channel" style="border: 1px solid #3A443C; color: #F2F1EC; text-decoration: none; padding: 14px 20px; border-radius: 2px">See how we work</a><button type="button" onClick="{{restart}}" style="background: none; border: 0; color: #8CC63F; font: inherit; padding: 14px 8px; cursor: pointer">Back to the form</button></div>
+</div>
+</sc-if>
+<sc-if value="{{open}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">STEP {{step}} / 3 · {{stepName}}</p>
+<p class="mono" style="margin: 0; font-size: 12px; color: #8C958E">* required</p>
+</div>
+<div style="display: flex; gap: 6px; margin: 16px 0 36px" aria-hidden="true">
+<span style="flex: 1; height: 4px; background: #8CC63F"></span><span style="flex: 1; height: 4px; background: {{bar2}}"></span><span style="flex: 1; height: 4px; background: {{bar3}}"></span>
+</div>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
+<div data-step="1" style="display: {{d1}}; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<label class="lb">Full name *<input class="in" name="name" type="text" autocomplete="name" required minlength="2" maxlength="120"></label>
+<label class="lb">Work email *<input class="in" name="email" type="email" autocomplete="email" required maxlength="200"></label>
+<label class="lb">Company *<input class="in" name="company" type="text" autocomplete="organization" required minlength="2" maxlength="160"></label>
+<label class="lb">Job title<input class="in" name="title" type="text" autocomplete="organization-title" maxlength="120"></label>
+<label class="lb">Phone<input class="in" name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+</div>
+<div data-step="2" style="display: {{d2}}; flex-direction: column; gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
+<label class="lb">Commodity *<select class="in" name="commodity" required><option>Manganese</option><option>Iron ore</option><option>Coal</option><option>Chrome</option><option>Other</option></select></label>
+<label class="lb">Origin (mine, siding or town) *<input class="in" name="origin" type="text" placeholder="e.g. Hotazel" required maxlength="160"></label>
+<label class="lb">Destination (port or market) *<input class="in" name="destination" type="text" placeholder="e.g. Port of Ngqura" required maxlength="160"></label>
+</div>
+<fieldset style="border: 0; margin: 0; padding: 0">
+<legend style="font-size: 14px; font-weight: 500; margin-bottom: 10px">Monthly tonnage *</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{bands}}" as="b" hint-placeholder-count="5"><label class="mono" style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #3A443C; padding: 10px 14px; font-size: 13px; border-radius: 2px; cursor: pointer; min-height: 44px; box-sizing: border-box"><input type="radio" name="tonnage" value="{{b}}" required style="accent-color: #8CC63F">{{b}}</label></sc-for>
+</div>
+</fieldset>
+<label class="lb">Message (optional, up to 1,500 characters)<textarea class="in" name="message" rows="4" maxlength="1500" style="resize: vertical"></textarea></label>
+</div>
+<div data-step="3" style="display: {{d3}}; flex-direction: column; gap: 20px">
+<dl class="mono" style="margin: 0; display: grid; grid-template-columns: auto 1fr auto; gap: 12px 24px; font-size: 14px; border-top: 1px solid #1C231E; padding-top: 20px">
+<dt style="color: #8C958E">ABOUT YOU</dt><dd style="margin: 0">Your name, company and email</dd><dd style="margin: 0"><button type="button" onClick="{{go1}}" style="background: none; border: 0; color: #8CC63F; font: inherit; cursor: pointer; padding: 4px">Edit</button></dd>
+<dt style="color: #8C958E">YOUR CARGO</dt><dd style="margin: 0">Commodity, route and tonnage band</dd><dd style="margin: 0"><button type="button" onClick="{{go2}}" style="background: none; border: 0; color: #8CC63F; font: inherit; cursor: pointer; padding: 4px">Edit</button></dd>
+</dl>
+<label style="display: flex; gap: 12px; font-size: 15px; align-items: start"><input type="checkbox" name="consent" style="accent-color: #8CC63F; width: 20px; height: 20px; margin-top: 3px"><span>I agree to the <a href="#">privacy notice</a>. Outside Logistics uses these details only to answer this enquiry. *</span></label>
+<label style="display: flex; gap: 12px; font-size: 15px; align-items: start; color: #C7CCC8"><input type="checkbox" name="marketing" style="accent-color: #8CC63F; width: 20px; height: 20px; margin-top: 3px"><span>Send me occasional updates. You can unsubscribe at any time.</span></label>
+<div class="cf-turnstile" data-sitekey="TURNSTILE_SITE_KEY" style="min-height: 24px"></div>
+<p class="mono" style="margin: 0; font-size: 12px; color: #8C958E">Protected by Cloudflare Turnstile.</p>
+</div>
+<p role="alert" style="display: {{errD}}; margin: 28px 0 0; padding: 14px 16px; border: 1px solid #8CC63F; color: #F2F1EC; font-size: 15px">{{error}}</p>
+<div style="display: flex; justify-content: space-between; gap: 12px; margin-top: 36px; flex-wrap: wrap">
+<button type="button" onClick="{{back}}" disabled="{{busy}}" style="background: none; border: 1px solid #3A443C; color: #F2F1EC; font: inherit; font-size: 15px; padding: 14px 22px; border-radius: 2px; cursor: pointer; visibility: {{backVis}}">← Back</button>
+<button type="button" onClick="{{next}}" disabled="{{busy}}" style="background: #8CC63F; border: 0; color: #0A0D0B; font: inherit; font-weight: 600; font-size: 15px; padding: 14px 24px; border-radius: 2px; cursor: pointer">{{nextLabel}}</button>
+</div>
+</sc-if>
+</form>
+
+<aside style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 1px; background: #1C231E; border: 1px solid #1C231E">
+<div style="background: #0A0D0B; padding: 28px">
+<p class="mono" style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.14em; color: #8C958E">ENQUIRIES</p>
+<a href="mailto:enquiries@outsidelogistics.co.za" style="font-size: 17px">enquiries@outsidelogistics.co.za</a><br>
+<a href="tel:+27832813548" style="color: #F2F1EC; text-decoration: none">+27 83 281 3548</a>
+</div>
+<div style="background: #0A0D0B; padding: 28px">
+<p class="mono" style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.14em; color: #8C958E">HEAD OFFICE</p>
+<p style="margin: 0">63 Main Road, Claremont<br>Cape Town, 7708, South Africa</p>
+</div>
+<div style="background: #0A0D0B; padding: 28px">
+<p class="mono" style="margin: 0 0 10px; font-size: 12px; letter-spacing: 0.14em; color: #8C958E">HOURS</p>
+<p style="margin: 0">[Office hours], SAST</p>
+</div>
+<div style="background: #121714; aspect-ratio: 4 / 3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; text-align: center">
+<button type="button" style="background: none; border: 1px solid #8CC63F; color: #8CC63F; font: inherit; font-size: 14px; padding: 12px 20px; border-radius: 2px; cursor: pointer">Load map</button>
+<p style="margin: 0; font-size: 13px; color: #8C958E; max-width: 260px">Loads Google Maps and its cookies. <a href="#">Open address in maps ↗</a></p>
+</div>
+</aside>
+</div>
+</section>
+
+<dc-import name="FFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1800}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { step: 1, status: 'idle', ref: '', error: '' };
+this.setForm = (el) => { if (el) this.form = el; };
+}
+valid(step) {
+const els = this.form ? [].slice.call(this.form.querySelectorAll('[data-step="' + step + '"] input, [data-step="' + step + '"] select, [data-step="' + step + '"] textarea')) : [];
+for (let i = 0; i < els.length; i++) { if (!els[i].checkValidity()) { els[i].reportValidity(); return false; } }
+if (step === 3) { const c = this.form.querySelector('input[name="consent"]'); if (!c.checked) { c.setCustomValidity('Please tick the box to agree to the privacy notice.'); c.reportValidity(); c.addEventListener('change', () => c.setCustomValidity(''), { once: true }); return false; } }
+return true;
+}
+async send() {
+const fd = new FormData(this.form), v = (k) => String(fd.get(k) || '').trim();
+const body = { name: v('name'), email: v('email'), company: v('company'), title: v('title'), phone: v('phone'), commodity: v('commodity'), origin: v('origin'), destination: v('destination'), tonnage: v('tonnage'), message: v('message'), consent: fd.get('consent') === 'on', marketing: fd.get('marketing') === 'on', website: v('website'), turnstileToken: v('cf-turnstile-response') };
+this.setState({ status: 'sending', error: '' });
+const live = /(^|\.)outsidelogistics\.co\.za$/.test(window.location.hostname);
+try {
+if (!live) { await new Promise((r) => setTimeout(r, 900)); this.setState({ status: 'done', ref: 'OL-2026-0001' }); return; }
+const res = await fetch('/api/enquiry', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+const j = await res.json().catch(() => ({}));
+if (res.ok && j.ok) { this.setState({ status: 'done', ref: j.reference || '' }); return; }
+const msg = res.status === 429 ? 'Too many attempts. Please wait a minute and try again.' : res.status === 422 ? 'Some details need another look. Please go back and check them.' : res.status === 400 ? 'The security check did not pass. Please reload the page and try again.' : 'We could not send this just now. Please email enquiries@outsidelogistics.co.za and we will pick it up.';
+this.setState({ status: 'error', error: msg });
+} catch (e) { this.setState({ status: 'error', error: 'We could not reach the server. Please email enquiries@outsidelogistics.co.za and we will pick it up.' }); }
+}
+renderVals() {
+const s = this.state.step, st = this.state.status, done = st === 'done';
+const names = ['ABOUT YOU', 'YOUR CARGO', 'CHECK AND SEND'];
+return {
+setForm: this.setForm, noSubmit: (e) => { if (e && e.preventDefault) e.preventDefault(); },
+step: s, stepName: names[s - 1], done, open: !done, ref: this.state.ref, error: this.state.error,
+errD: st === 'error' ? 'block' : 'none', busy: st === 'sending',
+d1: s === 1 ? 'grid' : 'none', d2: s === 2 ? 'flex' : 'none', d3: s === 3 ? 'flex' : 'none',
+bar2: s >= 2 ? '#8CC63F' : '#2E3830', bar3: s >= 3 ? '#8CC63F' : '#2E3830',
+backVis: s > 1 ? 'visible' : 'hidden', nextLabel: st === 'sending' ? 'Sending…' : (s === 3 ? 'Send enquiry' : 'Next step →'),
+bands: ['Under 10 kt', '10–50 kt', '50–200 kt', '200 kt–1 Mt', 'Over 1 Mt'],
+next: () => { if (!this.valid(s)) return; if (s === 3) this.send(); else this.setState({ step: s + 1, status: 'idle' }); },
+back: () => this.setState({ step: Math.max(1, s - 1), status: 'idle' }),
+go1: () => this.setState({ step: 1 }), go2: () => this.setState({ step: 2 }),
+restart: () => { if (this.form) this.form.reset(); this.setState({ step: 1, status: 'idle', ref: '', error: '' }); }
+};
+}
+}
+</script>
+</body>
+</html>

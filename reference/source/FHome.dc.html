@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>F · Ore Route · Home</title>
+<script src="./support.js"></script>
+<script src="/_blob/ad6fa84d5017daabece69f067ca28859"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0A0D0B}
+a{color:#8CC63F}a:hover{color:#B5E07A}
+:focus-visible{outline:2px solid #B5E07A;outline-offset:2px}
+.eb{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8CC63F;margin:0}
+.h2{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;font-size:clamp(2rem,4vw,3.5rem);line-height:1.05;letter-spacing:-.02em;margin:0}
+.wrap{max-width:1320px;margin:0 auto;padding:0 24px;box-sizing:border-box}
+.mono{font-family:'IBM Plex Mono',monospace}
+.st{font-family:'Saira Stencil One',sans-serif;font-weight:400;text-transform:uppercase}
+.dk{min-width:44px;min-height:44px;background:transparent;border:1px solid #2E3830;color:#C7CCC8;cursor:pointer;font-family:'Saira Stencil One',sans-serif;font-size:16px;border-radius:2px;padding:0 12px;transition:border-color .15s,background .15s,transform .12s}
+.dk:hover{border-color:#8CC63F;color:#F2F1EC}
+.dk:active{transform:scale(.97)}
+.dk[data-on="1"]{background:#8CC63F;border-color:#8CC63F;color:#0A0D0B}
+.dk.ov{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.chip{position:absolute;left:0;top:0;opacity:0;pointer-events:none;white-space:nowrap;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;background:rgba(10,13,11,.84);border:1px solid #2E3830;color:#C7CCC8;padding:4px 9px 4px 7px;display:flex;gap:7px;align-items:center;transition:opacity .25s,background .2s}
+.chip b{font-family:'Saira Stencil One',sans-serif;font-weight:400;font-size:13px;color:#8CC63F}
+.chip[data-on="1"]{background:#8CC63F;border-color:#8CC63F;color:#0A0D0B}
+.chip[data-on="1"] b{color:#0A0D0B}
+.rise{transition:transform .2s ease,border-color .2s ease}
+.rise:hover{transform:translateY(-3px);border-color:#8CC63F}
+.pill{border:1px solid #2E3830;color:#F2F1EC;text-decoration:none;font-size:14px;padding:6px 14px 6px 10px;border-radius:999px;display:inline-flex;align-items:center;gap:8px;transition:border-color .15s,background .15s}
+.pill:hover{border-color:#8CC63F;background:#121714;color:#F2F1EC}
+.pill i{width:8px;height:8px;border-radius:50%;display:inline-block;background:#8CC63F}
+a.row{position:relative;display:grid;grid-template-columns:56px 1fr 40px;gap:20px;align-items:center;padding:34px 8px 34px 0;border-top:1px solid #1C231E;color:#F2F1EC;text-decoration:none;overflow:hidden;transition:padding .3s}
+a.row::before{content:'';position:absolute;inset:0;background:#8CC63F;transform:translateY(101%);transition:transform .38s cubic-bezier(.2,.8,.2,1)}
+a.row>*{position:relative}
+a.row:hover,a.row:focus-visible{color:#0A0D0B;padding-left:20px}
+a.row:hover::before,a.row:focus-visible::before{transform:none}
+.rn{font-family:'Saira Stencil One',sans-serif;font-size:22px;color:#8CC63F;transition:color .3s}
+a.row:hover .rn{color:#0A0D0B}
+.rt{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-weight:700;font-size:clamp(1.4rem,2.4vw,2.1rem);line-height:1.1;letter-spacing:-.01em}
+.rd{display:block;margin-top:8px;font-size:15px;color:#8C958E;max-width:520px;transition:color .3s}
+a.row:hover .rd{color:#0A0D0B}
+.ri{color:#8CC63F;justify-self:end;transition:color .3s,transform .3s}
+a.row:hover .ri{color:#0A0D0B;transform:rotate(-8deg) scale(1.1)}
+.mov{display:block}.stl{display:none}
+@media (prefers-reduced-motion: reduce){.mov{display:none}.stl{display:block}}
+</style>
+</helmet>
+<div id="top" style="background: #0A0D0B; color: #F2F1EC; font-family: 'IBM Plex Sans', sans-serif; font-size: 17px; line-height: 1.6">
+<dc-import name="FHeader" active="home" hint-size="100%,73px"></dc-import>
+
+<section aria-label="Pit-to-port route map" style="position: relative; height: 820px; overflow: hidden; border-bottom: 1px solid #1C231E; background: #0A0D0B">
+<canvas ref="{{setCv}}" role="img" aria-label="Illustrative live 3D map of southern Africa. A glowing rail route runs from an inland mine through six stations to a port and out to a vessel." style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block"></canvas>
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, #0A0D0B 0%, rgba(10,13,11,0.86) 26%, rgba(10,13,11,0) 54%), linear-gradient(0deg, #0A0D0B 0%, rgba(10,13,11,0) 26%)"></div>
+
+<span class="chip" data-chip="0" aria-hidden="true"><b>01</b>Siding design</span>
+<span class="chip" data-chip="1" aria-hidden="true"><b>02</b>Train loading</span>
+<span class="chip" data-chip="2" aria-hidden="true"><b>03</b>Rail channel</span>
+<span class="chip" data-chip="3" aria-hidden="true"><b>04</b>Port off-load</span>
+<span class="chip" data-chip="4" aria-hidden="true"><b>05</b>Stockpile and vessel</span>
+<span class="chip" data-chip="5" aria-hidden="true"><b>06</b>Customs and land-side</span>
+
+<div class="wrap" style="position: relative; height: 100%; pointer-events: none">
+<div style="position: absolute; left: 24px; top: 84px; max-width: 600px">
+<p class="eb" style="display: inline-flex; gap: 10px; align-items: center"><span style="width: 8px; height: 8px; background: #8CC63F; display: inline-block"></span>South Africa · SADC · Africa</p>
+<h1 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: clamp(2.6rem, 5.6vw, 5.2rem); line-height: 0.95; letter-spacing: -0.02em; margin: 26px 0 24px">Your <span style="color: #8CC63F">pit-to-port</span> route to market.</h1>
+<p style="max-width: 500px; color: #C7CCC8; margin: 0 0 36px">We design and run the whole rail and port channel, from siding to stockpile to vessel, for the mines, smelters and farms that move Africa.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; pointer-events: auto">
+<a href="AServices.dc.html" style="background: #8CC63F; color: #0A0D0B; text-decoration: none; font-weight: 600; font-size: 15px; padding: 16px 24px; border-radius: 2px">Explore services →</a>
+<a href="AContact.dc.html" style="border: 1px solid #3A443C; background: rgba(10,13,11,0.6); color: #F2F1EC; text-decoration: none; font-weight: 500; font-size: 15px; padding: 16px 24px; border-radius: 2px">Talk to us</a>
+</div>
+</div>
+
+<div class="mono" style="position: absolute; right: 24px; top: 28px; text-align: right; font-size: 11px; letter-spacing: 0.12em; color: #8C958E; line-height: 1.9">
+<span>ILLUSTRATIVE · NOT TO SCALE · LIVE 3D</span><br>
+<span style="color: #F2F1EC">■</span> MINE &nbsp; <span style="color: #8CC63F">○</span> PORT &nbsp; <span style="color: #8CC63F">━</span> CORRIDOR &nbsp; <span style="color: #F2F1EC">┅</span> CROSS-BORDER<br>
+<span>MOVE YOUR CURSOR OVER THE MAP</span>
+</div>
+
+<div style="position: absolute; left: 24px; right: 24px; bottom: 28px; background: rgba(10,13,11,0.82); border: 1px solid #1C231E; padding: 20px 24px; display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; pointer-events: auto; backdrop-filter: blur(8px)">
+<div style="flex: 1 1 460px; min-width: 0">
+<p class="mono" data-i="n" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8CC63F">ROUTE OVERVIEW</p>
+<h2 data-i="t" style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: 26px; line-height: 1.15; margin: 8px 0 8px">Pit to port, live</h2>
+<p data-i="b" style="margin: 0; font-size: 15px; color: #C7CCC8; max-width: 560px">Pick a station to fly the camera along the channel, or let the tour run.</p>
+</div>
+<dl class="mono" style="flex: 1 1 240px; margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; font-size: 12px; align-content: start">
+<dt style="color: #8C958E">WE MANAGE</dt><dd data-i="m" style="margin: 0">Mine to vessel</dd>
+<dt style="color: #8C958E">YOU SEE</dt><dd data-i="v" style="margin: 0">One accountable channel</dd>
+<dt style="color: #8C958E">NEXT</dt><dd data-i="x" style="margin: 0">01 · Siding design</dd>
+</dl>
+<div role="group" aria-label="Choose a station" style="display: flex; flex-wrap: wrap; gap: 8px">
+<button type="button" class="dk ov" data-dk="-1" data-on="1" aria-label="Route overview" onClick="{{p0}}">Overview</button>
+<button type="button" class="dk" data-dk="0" data-on="0" aria-label="Station 1, Siding design" onClick="{{p1}}">01</button>
+<button type="button" class="dk" data-dk="1" data-on="0" aria-label="Station 2, Train loading" onClick="{{p2}}">02</button>
+<button type="button" class="dk" data-dk="2" data-on="0" aria-label="Station 3, Rail channel" onClick="{{p3}}">03</button>
+<button type="button" class="dk" data-dk="3" data-on="0" aria-label="Station 4, Port off-load" onClick="{{p4}}">04</button>
+<button type="button" class="dk" data-dk="4" data-on="0" aria-label="Station 5, Stockpile and vessel" onClick="{{p5}}">05</button>
+<button type="button" class="dk" data-dk="5" data-on="0" aria-label="Station 6, Customs and land-side" onClick="{{p6}}">06</button>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Track record" style="border-bottom: 1px solid #1C231E">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr))">
+<div style="padding: 40px 24px 40px 0; border-right: 1px solid #1C231E">
+<p class="mono" style="margin: 0; font-size: 11px; letter-spacing: 0.14em; color: #8C958E">LOG 01 · RECORD</p>
+<p class="st" style="font-size: 56px; line-height: 1; margin: 12px 0 0; color: #8CC63F">226.3<span style="font-size: 26px"> Mt</span></p>
+<p style="font-size: 14px; color: #C7CCC8; margin: 14px 0 10px">A national rail record in 2017/18, set by a team our leadership ran.</p>
+<p class="mono" style="margin: 0; font-size: 11px; letter-spacing: 0.1em; color: #8C958E">SOURCE: [TO CONFIRM]</p>
+</div>
+<div style="padding: 40px 24px; border-right: 1px solid #1C231E">
+<p class="mono" style="margin: 0; font-size: 11px; letter-spacing: 0.14em; color: #8C958E">LOG 02 · HAND-OVERS</p>
+<p class="st" style="font-size: 56px; line-height: 1; margin: 12px 0 0">06</p>
+<p style="font-size: 14px; color: #C7CCC8; margin: 14px 0 10px">Stations in one accountable channel, siding to vessel.</p>
+<a href="#channel" class="mono" style="font-size: 11px; letter-spacing: 0.1em">SEE THE CHANNEL ↓</a>
+</div>
+<div style="padding: 40px 24px; border-right: 1px solid #1C231E">
+<p class="mono" style="margin: 0; font-size: 11px; letter-spacing: 0.14em; color: #8C958E">LOG 03 · WATCH</p>
+<p class="st" style="font-size: 56px; line-height: 1; margin: 12px 0 0">24/7</p>
+<p style="font-size: 14px; color: #C7CCC8; margin: 14px 0 10px">Control tower watching fleet, train and channel performance.</p>
+<a href="AServices.dc.html" class="mono" style="font-size: 11px; letter-spacing: 0.1em">HOW IT WORKS ↗</a>
+</div>
+<div style="padding: 40px 0 40px 24px">
+<p class="mono" style="margin: 0; font-size: 11px; letter-spacing: 0.14em; color: #8C958E">LOG 04 · RANGE</p>
+<p class="st" style="font-size: 56px; line-height: 1; margin: 12px 0 0">20+</p>
+<p style="font-size: 14px; color: #C7CCC8; margin: 14px 0 10px">Commodities across four families, from iron ore to hops.</p>
+<a href="#tray" class="mono" style="font-size: 11px; letter-spacing: 0.1em">THE CORE TRAY ↓</a>
+</div>
+</div>
+</section>
+
+<section style="padding: 128px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 56px 80px; align-items: flex-start">
+<div style="flex: 1 1 340px; position: sticky; top: 40px">
+<p class="eb">What makes us different</p>
+<h2 class="h2" style="margin-top: 20px">You take care of mining. We take care of the entire chain.</h2>
+<p style="color: #8C958E; margin: 28px 0 0; max-width: 420px">Built on executive experience at South Africa's national rail and port operators, and focused on one thing: your tonnage.</p>
+<a href="AServices.dc.html" style="display: inline-block; margin-top: 32px; font-weight: 600">All services →</a>
+</div>
+<div style="flex: 2 1 640px; min-width: 0; border-bottom: 1px solid #1C231E">
+<sc-for list="{{tiles}}" as="t" hint-placeholder-count="6">
+<a href="AServices.dc.html" class="row">
+<span class="rn">{{t.n}}</span>
+<span style="display: block; min-width: 0"><span class="rt">{{t.title}}</span><span class="rd">{{t.body}}</span></span>
+<svg class="ri" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{t.icon}}"></path></svg>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="channel" style="background: #0D110E; border-top: 1px solid #1C231E; border-bottom: 1px solid #1C231E; padding: 128px 0">
+<div class="wrap">
+<p class="eb">The channel · cross-section</p>
+<h2 class="h2" style="margin-top: 20px; max-width: 880px">Between the mine gate and the ship's hold, it's on us.</h2>
+<figure style="margin: 64px 0 0; border: 1px solid #1C231E; background: #0A0D0B">
+<svg viewBox="0 0 1440 640" style="display: block; width: 100%; height: auto" role="img" aria-label="Illustrative cross-section from an open pit and mine gate, along a rail line, to a rotary tippler, stockpiles, a ship loader and a bulk carrier at a port">
+<defs>
+<pattern id="slp" width="16" height="12" patternUnits="userSpaceOnUse"><rect x="4" y="0" width="6" height="12" fill="#2E3830"></rect></pattern>
+<pattern id="hat" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V8" stroke="#1C231E" stroke-width="2"></path></pattern>
+<g id="wag">
+<path d="M-8 30 H0 M76 30 H84" stroke="#8C958E" stroke-width="3"></path>
+<path d="M0 8 H76 V26 L64 38 H12 L0 26 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M2 8 L10 -3 L22 3 L32 -6 L44 2 L56 -5 L68 3 L74 8 Z" fill="#5A6A5E" stroke="#8C958E" stroke-width="1"></path>
+<path d="M12 8 V30 M26 8 V32 M40 8 V34 M54 8 V32 M66 8 V30" stroke="#1C231E" stroke-width="2"></path>
+<path d="M0 21 H76" stroke="#8CC63F" stroke-width="2"></path>
+<rect x="8" y="36" width="24" height="6" fill="#1C231E" stroke="#8C958E"></rect><rect x="44" y="36" width="24" height="6" fill="#1C231E" stroke="#8C958E"></rect>
+<g fill="#0A0D0B" stroke="#C7CCC8" stroke-width="1.5"><circle cx="14" cy="44" r="5"></circle><circle cx="26" cy="44" r="5"></circle><circle cx="50" cy="44" r="5"></circle><circle cx="62" cy="44" r="5"></circle></g>
+</g>
+<g id="loc">
+<path d="M0 30 H-8" stroke="#8C958E" stroke-width="3"></path>
+<path d="M0 6 H82 L90 -4 H122 V40 H0 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<rect x="96" y="2" width="18" height="14" fill="#8CC63F" opacity="0.9"></rect><path d="M105 2 V16" stroke="#0A0D0B"></path>
+<path d="M0 26 H122" stroke="#8CC63F" stroke-width="3"></path>
+<path d="M8 12 H28 M8 16 H28 M8 20 H28 M44 12 H64 M44 16 H64 M44 20 H64" stroke="#2E3830" stroke-width="2"></path>
+<path d="M44 6 L56 -10 L68 6 M52 -10 H62" fill="none" stroke="#F2F1EC" stroke-width="1.5"></path>
+<circle cx="122" cy="30" r="3.5" fill="#F2F1EC"></circle>
+<rect x="8" y="38" width="30" height="7" fill="#1C231E" stroke="#8C958E"></rect><rect x="84" y="38" width="30" height="7" fill="#1C231E" stroke="#8C958E"></rect>
+<g fill="#0A0D0B" stroke="#C7CCC8" stroke-width="1.5"><circle cx="16" cy="46" r="6"></circle><circle cx="30" cy="46" r="6"></circle><circle cx="92" cy="46" r="6"></circle><circle cx="106" cy="46" r="6"></circle></g>
+</g>
+<g id="mast"><path d="M0 0 V-64 M0 -58 H18 M0 -64 L-8 -56" stroke="#8C958E" stroke-width="2.5" fill="none"></path><path d="M18 -58 V-52" stroke="#C7CCC8" stroke-width="2"></path></g>
+</defs>
+
+<g stroke="#161D18" stroke-width="1"><path d="M0 60 H1440 M0 100 H1440 M0 140 H1440 M0 180 H1440 M0 220 H1440 M0 260 H1440"></path></g>
+<circle cx="150" cy="190" r="34" fill="none" stroke="#2E3830" stroke-width="1.5"></circle><circle cx="150" cy="190" r="22" fill="none" stroke="#1C231E" stroke-width="1.5"></circle>
+<path d="M360 400 L420 350 L470 380 L560 320 L640 372 L720 340 L820 380 L900 346 L1000 392 L1100 400 Z" fill="#0F1511"></path>
+
+<path d="M0 400 L20 400 L50 400 L72 424 L124 424 L148 448 L196 448 L220 472 L290 472 L310 448 L332 448 L344 424 L354 400 L1196 400 L1196 470 L1196 640 L0 640 Z" fill="#121714"></path>
+<path d="M0 400 L50 400 L72 424 L124 424 L148 448 L196 448 L220 472 L290 472 L310 448 L332 448 L344 424 L354 400 L1196 400" fill="none" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M50 400 L72 424 M124 424 L148 448 M196 448 L220 472 M290 472 L310 448 M332 448 L344 424" stroke="#8C958E" stroke-width="1.5" fill="none"></path>
+<path d="M72 424 H124 M148 448 H196 M220 472 H290 M310 448 H332" stroke="#8CC63F" stroke-width="3" fill="none"></path>
+<path d="M0 520 H1196 M0 560 H1196 M0 600 H1196" stroke="#161D18" stroke-width="1"></path>
+<path d="M0 400 L50 400 L72 424 L124 424 L148 448 L196 448 L220 472 L290 472 L310 448 L332 448 L344 424 L354 400 L400 400 L400 640 L0 640 Z" fill="url(#hat)" opacity="0.5"></path>
+<path d="M60 404 L96 428 L140 428 L168 452 L214 452 L236 476" stroke="#F2F1EC" stroke-width="1.2" stroke-dasharray="6 6" fill="none" opacity="0.5"></path>
+
+<g transform="translate(78 424)">
+<path d="M0 -4 H52 M0 -14 H52" stroke="none"></path>
+<g fill="#0D110E" stroke="#C7CCC8" stroke-width="1.4">
+<path d="M0 -14 H10 L14 -26 H24 L26 -14 Z"></path>
+<path d="M18 -14 L26 -30 H48 L48 -14 Z" transform="translate(0 0)"></path>
+<rect x="2" y="-18" width="46" height="6"></rect>
+</g>
+<path d="M22 -32 L28 -44 L46 -38 L48 -32 Z" fill="#5A6A5E" stroke="#8C958E"></path>
+<path d="M26 -22 H48" stroke="#8CC63F" stroke-width="2"></path>
+<rect x="6" y="-24" width="6" height="6" fill="#8CC63F" opacity="0.8"></rect>
+<g fill="#0A0D0B" stroke="#C7CCC8" stroke-width="1.4"><circle cx="10" cy="-6" r="6.5"></circle><circle cx="38" cy="-6" r="6.5"></circle></g>
+<circle cx="10" cy="-6" r="2" fill="#C7CCC8"></circle><circle cx="38" cy="-6" r="2" fill="#C7CCC8"></circle>
+</g>
+
+<g transform="translate(236 472)">
+<rect x="0" y="-12" width="54" height="12" rx="6" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.4"></rect>
+<g fill="#0A0D0B" stroke="#8C958E"><circle cx="9" cy="-6" r="4"></circle><circle cx="27" cy="-6" r="4"></circle><circle cx="45" cy="-6" r="4"></circle></g>
+<path d="M8 -12 V-26 H40 V-12 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.4"></path>
+<path d="M28 -26 V-44 H42 V-26" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.4"></path><rect x="31" y="-41" width="8" height="8" fill="#8CC63F" opacity="0.85"></rect>
+<rect x="38" y="-24" width="14" height="12" fill="#1C231E" stroke="#8C958E"></rect>
+<g><animateTransform attributeName="transform" type="rotate" values="0 14 -24;-6 14 -24;0 14 -24" dur="5s" repeatCount="indefinite"></animateTransform>
+<path d="M14 -24 L-18 -52 L-40 -32" fill="none" stroke="#C7CCC8" stroke-width="5" stroke-linejoin="round"></path>
+<path d="M-40 -32 L-52 -22 L-34 -14 L-28 -26 Z" fill="#0D110E" stroke="#F2F1EC" stroke-width="1.5"></path></g>
+</g>
+
+<g>
+<path d="M354 400 V352 H416 V400" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M346 322 H424 L408 352 H362 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M356 328 H414" stroke="#8CC63F" stroke-width="2"></path>
+<path d="M372 352 V400 M398 352 V400" stroke="#1C231E" stroke-width="2"></path>
+<circle cx="385" cy="376" r="10" fill="none" stroke="#8C958E" stroke-width="1.5"></circle><path d="M378 376 H392 M385 369 V383" stroke="#8C958E" stroke-width="1.5"><animateTransform attributeName="transform" type="rotate" values="0 385 376;360 385 376" dur="6s" repeatCount="indefinite"></animateTransform></path>
+<path d="M366 322 L372 306 H396 L402 322" fill="none" stroke="#8C958E" stroke-width="1.5"></path>
+</g>
+
+<g>
+<path d="M418 340 L532 286" stroke="#C7CCC8" stroke-width="2" fill="none"></path>
+<path d="M418 348 L532 294" stroke="#C7CCC8" stroke-width="2" fill="none"></path>
+<path d="M418 344 L532 290" stroke="#8CC63F" stroke-width="3" stroke-dasharray="8 10" fill="none"><animate attributeName="stroke-dashoffset" values="0;-36" dur="1.6s" repeatCount="indefinite"></animate></path>
+<path d="M440 330 V400 M480 311 V400 M520 292 V400" stroke="#2E3830" stroke-width="3"></path>
+<path d="M440 334 L480 376 M480 316 L520 360" stroke="#1C231E" stroke-width="2"></path>
+<g fill="#0A0D0B" stroke="#8C958E"><circle cx="440" cy="334" r="3.5"></circle><circle cx="460" cy="324" r="3.5"></circle><circle cx="480" cy="315" r="3.5"></circle><circle cx="500" cy="306" r="3.5"></circle></g>
+</g>
+
+<g>
+<rect x="528" y="402" width="94" height="16" fill="url(#slp)" opacity="0"></rect>
+<path d="M534 400 V300 M616 400 V300" stroke="#2E3830" stroke-width="5"></path>
+<path d="M534 330 L616 300 M534 360 L616 330 M534 300 L616 330 M534 330 L616 360" stroke="#1C231E" stroke-width="2" fill="none"></path>
+<rect x="522" y="258" width="104" height="46" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect>
+<path d="M522 304 H626 L596 356 H552 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M522 282 H626" stroke="#8CC63F" stroke-width="3"></path>
+<path d="M530 262 L530 300 M544 262 V300" stroke="#1C231E" stroke-width="2"></path>
+<path d="M566 356 V366 H582 V356" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M628 258 V404 M628 258 H634" stroke="#8C958E" stroke-width="2" fill="none"></path>
+<path d="M628 270 H640 M628 290 H640 M628 310 H640 M628 330 H640 M628 350 H640 M628 370 H640 M628 390 H640" stroke="#8C958E" stroke-width="1.5"></path>
+<rect x="536" y="266" width="12" height="8" fill="#8CC63F" opacity="0.9"></rect>
+<path d="M574 366 V396" stroke="#8CC63F" stroke-width="3" stroke-dasharray="4 6"><animate attributeName="stroke-dashoffset" values="0;-20" dur="0.7s" repeatCount="indefinite"></animate></path>
+</g>
+
+<rect x="400" y="400" width="800" height="18" fill="#0F1511"></rect>
+<path d="M400 400 H1100" stroke="#2E3830" stroke-width="2"></path>
+<rect x="400" y="404" width="700" height="12" fill="url(#slp)"></rect>
+<path d="M400 405 H1100 M400 415 H1100" stroke="#C7CCC8" stroke-width="2"></path>
+
+<g>
+<path d="M700 404 V318 M772 404 V318 M690 318 H782" stroke="#C7CCC8" stroke-width="4" fill="none"></path>
+<rect x="702" y="296" width="68" height="22" fill="#F2F1EC"></rect>
+<text x="736" y="311" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="500" fill="#0A0D0B" letter-spacing="1">MINE GATE</text>
+<path d="M700 330 L772 330" stroke="#8CC63F" stroke-width="2"></path>
+<rect x="648" y="368" width="34" height="32" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect><path d="M644 368 H686 L665 352 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<rect x="654" y="376" width="12" height="10" fill="#8CC63F" opacity="0.8"></rect>
+<path d="M684 392 H698" stroke="#F2F1EC" stroke-width="3"></path><path d="M690 384 V400" stroke="#8C958E" stroke-width="2"></path>
+</g>
+
+<g>
+<rect x="838" y="352" width="44" height="48" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect>
+<path d="M834 352 H886 L878 340 H842 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<g fill="#8CC63F" opacity="0.85"><rect x="844" y="360" width="8" height="7"></rect><rect x="856" y="360" width="8" height="7"></rect><rect x="868" y="360" width="8" height="7"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"></animate></rect><rect x="844" y="372" width="8" height="7"></rect><rect x="856" y="372" width="8" height="7"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"></animate></rect><rect x="868" y="372" width="8" height="7"></rect></g>
+<path d="M860 340 V310" stroke="#C7CCC8" stroke-width="2"></path>
+<g transform="translate(860 304)"><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="7s" repeatCount="indefinite"></animateTransform><path d="M-16 0 Q0 -14 16 0" fill="none" stroke="#F2F1EC" stroke-width="2"></path><path d="M0 0 V6" stroke="#C7CCC8" stroke-width="2"></path></g></g>
+<circle cx="860" cy="304" r="2.5" fill="#8CC63F"></circle>
+</g>
+
+<g>
+<use href="#mast" x="800" y="400"></use><use href="#mast" x="940" y="400"></use><use href="#mast" x="1010" y="400"></use>
+<path d="M800 344 Q870 352 940 344 T1010 344" fill="none" stroke="#C7CCC8" stroke-width="1.4"></path>
+<path d="M940 372 V400" stroke="#8C958E" stroke-width="3"></path><rect x="932" y="352" width="16" height="22" rx="2" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect>
+<circle cx="940" cy="358" r="3" fill="#2E3830"></circle><circle cx="940" cy="368" r="3.5" fill="#8CC63F"><animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"></animate></circle>
+</g>
+
+<g>
+<path d="M1000 400 V346 H1074 V400" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M996 346 L1037 322 L1078 346" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M1012 400 V376 Q1037 356 1062 376 V400" fill="#0A0D0B" stroke="#8C958E" stroke-width="1.5"></path>
+<g transform="translate(1037 380)"><g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="9s" repeatCount="indefinite"></animateTransform><circle r="14" fill="none" stroke="#8CC63F" stroke-width="2"></circle><path d="M-14 0 H14 M0 -14 V14" stroke="#8CC63F" stroke-width="1.5"></path></g></g>
+<path d="M1074 392 H1112" stroke="#8C958E" stroke-width="5"></path><path d="M1074 392 H1112" stroke="#8CC63F" stroke-width="2" stroke-dasharray="6 8"><animate attributeName="stroke-dashoffset" values="0;-28" dur="1.2s" repeatCount="indefinite"></animate></path>
+</g>
+
+<g>
+<path d="M1096 400 L1112 366 L1124 372 L1138 346 L1152 380 L1164 400 Z" fill="#1C231E" stroke="#C7CCC8" stroke-width="1.5"></path>
+<path d="M1112 366 L1124 400 M1138 346 L1146 400 M1124 372 L1132 400" stroke="#2E3830" stroke-width="1.5"></path>
+<path d="M1138 346 L1124 372 M1138 346 L1152 380" stroke="#F2F1EC" stroke-width="1" opacity="0.5"></path>
+<path d="M1118 400 V318 M1118 318 L1150 336 M1118 318 L1096 340" stroke="#C7CCC8" stroke-width="2.5" fill="none"></path>
+<path d="M1118 330 L1152 350" stroke="#8CC63F" stroke-width="2" stroke-dasharray="3 5"><animate attributeName="stroke-dashoffset" values="0;-16" dur="0.8s" repeatCount="indefinite"></animate></path>
+</g>
+
+<path d="M1196 400 H1204 V470" stroke="#C7CCC8" stroke-width="1.5" fill="none"></path>
+<rect x="1196" y="400" width="12" height="70" fill="#121714"></rect>
+<path d="M1196 410 H1208 M1196 430 H1208 M1196 450 H1208" stroke="#2E3830" stroke-width="2"></path>
+
+<rect x="1208" y="430" width="232" height="210" fill="#0B100D"></rect>
+<path d="M1208 430 H1440" stroke="#8C958E" stroke-width="1.5"></path>
+<g stroke="#1C231E" stroke-width="1.5" fill="none"><path d="M1208 470 H1440 M1208 510 H1440 M1208 560 H1440 M1208 610 H1440"></path></g>
+<g fill="none" stroke="#2E3830" stroke-width="1.5"><g><animateTransform attributeName="transform" type="translate" values="0 0;-40 0" dur="5s" repeatCount="indefinite"></animateTransform><path d="M1208 446 q10 -5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"></path><path d="M1228 490 q10 -5 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"></path></g></g>
+
+<g>
+<path d="M1176 400 V262 M1196 400 V262 M1176 262 H1196 M1176 320 L1196 300 M1176 360 L1196 340" stroke="#C7CCC8" stroke-width="2.5" fill="none"></path>
+<rect x="1170" y="250" width="32" height="18" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect>
+<path d="M1170 258 H1202" stroke="#8CC63F" stroke-width="3"></path>
+<path d="M1170 256 L1096 270 M1202 256 L1318 330" stroke="#C7CCC8" stroke-width="2" fill="none"></path>
+<path d="M1318 330 V352" stroke="#8CC63F" stroke-width="3" stroke-dasharray="4 5"><animate attributeName="stroke-dashoffset" values="0;-18" dur="0.7s" repeatCount="indefinite"></animate></path>
+<path d="M1312 330 H1324 L1320 340 H1316 Z" fill="#0D110E" stroke="#C7CCC8"></path>
+</g>
+
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="5.5s" repeatCount="indefinite"></animateTransform>
+<g transform="translate(1210 442) scale(0.93)">
+<path d="M0 -34 H196 L230 -54 L208 0 H18 Z" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.8"></path>
+<path d="M12 -8 H212" stroke="#8CC63F" stroke-width="3"></path>
+<path d="M2 -22 H226" stroke="#2E3830" stroke-width="1.5"></path>
+<g fill="#0A0D0B" stroke="#8C958E" stroke-width="1.2"><circle cx="30" cy="-18" r="3"></circle><circle cx="46" cy="-18" r="3"></circle><circle cx="62" cy="-18" r="3"></circle></g>
+<g fill="#0D110E" stroke="#C7CCC8" stroke-width="1.4"><rect x="76" y="-42" width="30" height="9"></rect><rect x="114" y="-42" width="30" height="9"></rect><rect x="152" y="-42" width="30" height="9"></rect></g>
+<g fill="#5A6A5E" stroke="#8C958E" stroke-width="1"><path d="M78 -42 L86 -50 L96 -46 L104 -42 Z"></path><path d="M116 -42 L124 -52 L136 -46 L142 -42 Z"></path><path d="M154 -42 L162 -49 L172 -45 L180 -42 Z"></path></g>
+<g stroke="#C7CCC8" stroke-width="2" fill="none"><path d="M110 -34 V-62 L124 -70 M148 -34 V-62 L134 -70"></path></g>
+<rect x="2" y="-84" width="40" height="50" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect>
+<rect x="2" y="-94" width="40" height="10" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect>
+<g fill="#8CC63F" opacity="0.9"><rect x="7" y="-90" width="6" height="5"></rect><rect x="17" y="-90" width="6" height="5"></rect><rect x="27" y="-90" width="6" height="5"></rect></g>
+<g fill="#C7CCC8" opacity="0.5"><rect x="8" y="-76" width="8" height="6"></rect><rect x="20" y="-76" width="8" height="6"></rect><rect x="32" y="-76" width="6" height="6"></rect><rect x="8" y="-64" width="8" height="6"></rect><rect x="20" y="-64" width="8" height="6"></rect><rect x="32" y="-64" width="6" height="6"></rect></g>
+<rect x="12" y="-110" width="14" height="16" fill="#0D110E" stroke="#C7CCC8" stroke-width="1.5"></rect><rect x="12" y="-106" width="14" height="4" fill="#8CC63F"></rect>
+<path d="M32 -94 V-118 M26 -112 H38" stroke="#C7CCC8" stroke-width="2"></path>
+</g>
+</g>
+
+<path d="M1030 300 V280" stroke="none"></path>
+<g fill="none" stroke="#F2F1EC" stroke-width="1.5">
+<circle cx="1376" cy="238" r="28" stroke="#8CC63F" stroke-width="2"></circle><circle cx="1376" cy="238" r="21" stroke="#2E3830"></circle>
+<path d="M1364 238 L1372 246 L1390 228" stroke="#8CC63F" stroke-width="3"></path>
+</g>
+<path d="M1370 380 Q 1400 330 1380 270" fill="none" stroke="#8CC63F" stroke-width="1.8" stroke-dasharray="4 6"><animate attributeName="stroke-dashoffset" values="0;-20" dur="1.4s" repeatCount="indefinite"></animate></path>
+
+<g class="mov">
+<g><animateMotion path="M0 0 H 250" dur="13s" repeatCount="indefinite" calcMode="linear"></animateMotion><animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;0.08;0.5;0.86;1" dur="13s" repeatCount="indefinite"></animate>
+<g transform="translate(420 363)"><use href="#wag" x="0"></use><use href="#wag" x="90"></use><use href="#wag" x="180"></use><use href="#wag" x="270"></use><use href="#loc" x="370" y="-3"></use></g>
+</g>
+</g>
+<g class="stl" transform="translate(460 363)"><use href="#wag" x="0"></use><use href="#wag" x="90"></use><use href="#wag" x="180"></use><use href="#wag" x="270"></use><use href="#loc" x="370" y="-3"></use></g>
+
+<g font-family="IBM Plex Mono, monospace" font-size="10" fill="#8C958E" letter-spacing="1">
+<text x="236" y="500">OPEN PIT</text><text x="66" y="368">HAUL TRUCK</text><text x="236" y="420" text-anchor="start">EXCAVATOR</text>
+<text x="352" y="296">CRUSHER</text><text x="470" y="272">CONVEYOR</text><text x="526" y="244">LOADOUT SILO</text>
+<text x="826" y="332">CONTROL TOWER</text><text x="1002" y="314">TIPPLER</text><text x="1100" y="304">STACKER</text><text x="1086" y="424" text-anchor="start">STOCKPILES</text>
+<text x="1160" y="238">SHIP LOADER</text><text x="1300" y="470">BULK CARRIER</text>
+</g>
+<g font-family="IBM Plex Mono, monospace" font-size="12.5" fill="#C7CCC8">
+<g stroke="#2E3830" stroke-dasharray="3 3"><line x1="470" y1="86" x2="470" y2="260"></line><line x1="580" y1="86" x2="580" y2="236"></line><line x1="860" y1="86" x2="860" y2="296"></line><line x1="1037" y1="86" x2="1037" y2="300"></line><line x1="1190" y1="86" x2="1190" y2="228"></line><line x1="1376" y1="86" x2="1376" y2="208"></line></g>
+<g fill="#0A0D0B" stroke="#8CC63F" stroke-width="2"><circle cx="470" cy="70" r="16"></circle><circle cx="580" cy="70" r="16"></circle><circle cx="860" cy="70" r="16"></circle><circle cx="1037" cy="70" r="16"></circle><circle cx="1190" cy="70" r="16"></circle><circle cx="1376" cy="70" r="16"></circle></g>
+<g text-anchor="middle" fill="#8CC63F"><text x="470" y="75">01</text><text x="580" y="75">02</text><text x="860" y="75">03</text><text x="1037" y="75">04</text><text x="1190" y="75">05</text><text x="1376" y="75">06</text></g>
+<g text-anchor="middle" letter-spacing="1"><text x="470" y="40">SIDING</text><text x="580" y="40">LOADING</text><text x="860" y="40">RAIL</text><text x="1037" y="40">OFF-LOAD</text><text x="1190" y="40">STOCKPILE + VESSEL</text><text x="1376" y="40">CUSTOMS</text></g>
+</g>
+<text x="16" y="624" font-family="IBM Plex Mono, monospace" font-size="10" fill="#8C958E" letter-spacing="1">ILLUSTRATIVE · NOT TO SCALE</text>
+</svg>
+</figure>
+<ol style="list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1px; background: #1C231E; border: 1px solid #1C231E">
+<sc-for list="{{strata}}" as="s" hint-placeholder-count="6">
+<li style="background: #0D110E; padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 8px">
+<span class="st" style="font-size: 30px; line-height: 1; color: #8CC63F">{{s.n}}</span>
+<span style="font-size: 15px; font-weight: 500">{{s.name}}</span>
+</li>
+</sc-for>
+</ol>
+</div>
+</section>
+
+<section id="tray" style="border-bottom: 1px solid #1C231E">
+<div style="position: relative; height: 720px; overflow: hidden">
+<canvas ref="{{setCv2}}" role="img" aria-label="Twenty-two commodities, each shown as its own object, such as iron ore, coal, a steel coil, a container and a barrel, floating in an endless figure-of-eight loop. Hover one to read its name." style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; display: block"></canvas>
+<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 40% 36% at 50% 48%, rgba(10,13,11,0.92) 0%, rgba(10,13,11,0.6) 60%, rgba(10,13,11,0) 100%)"></div>
+<div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 0 24px; pointer-events: none">
+<div style="max-width: 720px">
+<p class="eb">What we move</p>
+<h2 class="h2" style="margin-top: 20px">Every commodity, <span style="color: #8CC63F">handled like it's ours.</span></h2>
+<p style="margin: 24px auto 0; color: #C7CCC8; max-width: 540px">Twenty-two commodities in four families. Each one has its own grade, handling and port rules, and we plan the channel around them.</p>
+</div>
+</div>
+<p class="mono" data-cap="1" style="position: absolute; left: 0; right: 0; bottom: 20px; text-align: center; margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8C958E; pointer-events: none">HOVER A COMMODITY TO READ ITS NAME</p>
+</div>
+<div class="wrap" style="padding-top: 72px; padding-bottom: 112px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px">
+<sc-for list="{{families}}" as="f" hint-placeholder-count="4">
+<div style="border-top: 2px solid #8CC63F; padding-top: 18px">
+<h3 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: 18px; margin: 0 0 16px">{{f.name}}</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{f.items}}" as="c" hint-placeholder-count="5"><a href="AIndustries.dc.html" class="pill"><i></i>{{c}}</a></sc-for>
+</div>
+</div>
+</sc-for>
+</div>
+<p style="margin: 40px 0 0"><a href="AIndustries.dc.html" style="font-weight: 600">All industries →</a></p>
+</div>
+</section>
+
+<section style="background: #0D110E; border-top: 1px solid #1C231E; border-bottom: 1px solid #1C231E; padding: 128px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
+<figure style="flex: 1 1 480px; margin: 0; aspect-ratio: 4 / 3; background: #121714; border: 1px solid #1C231E; display: flex; align-items: flex-end; padding: 20px; box-sizing: border-box">
+<figcaption class="mono" style="font-size: 11px; letter-spacing: 0.12em; color: #8C958E">PHOTO · 24/7 CONTROL ROOM, OWN OR LICENSED IMAGE</figcaption>
+</figure>
+<div style="flex: 1 1 440px">
+<p class="eb">Customer-Led Solutions</p>
+<h2 class="h2" style="margin-top: 20px">Own your wagons. Own your slots. <span style="color: #8CC63F">Own your channel.</span></h2>
+<p style="color: #C7CCC8; margin: 28px 0 32px">Our CLS model ringfences wagons, trains and slots for the long term. The control tower tracks fleet, train and channel performance, so a deviation is caught before it costs you a vessel.</p>
+<ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #1C231E">
+<li style="padding: 16px 0; border-bottom: 1px solid #1C231E; display: flex; gap: 16px"><span class="mono" style="color: #8CC63F; font-size: 13px">01</span>Clear visibility of every rail and port account</li>
+<li style="padding: 16px 0; border-bottom: 1px solid #1C231E; display: flex; gap: 16px"><span class="mono" style="color: #8CC63F; font-size: 13px">02</span>Re-engineered revenues and savings, shared with you</li>
+<li style="padding: 16px 0; border-bottom: 1px solid #1C231E; display: flex; gap: 16px"><span class="mono" style="color: #8CC63F; font-size: 13px">03</span>Algorithmic models for the best to-be channel</li>
+<li style="padding: 16px 0; border-bottom: 1px solid #1C231E; display: flex; gap: 16px"><span class="mono" style="color: #8CC63F; font-size: 13px">04</span>Built to work alongside the national rail and port operators</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section style="padding: 128px 0">
+<div class="wrap">
+<div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: end; margin-bottom: 56px">
+<div><p class="eb">Experience · core log</p><h2 class="h2" style="margin-top: 20px">Not theorists. Trailblazers.</h2></div>
+<a href="AAbout.dc.html" style="font-weight: 600">About Outside Logistics →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<sc-for list="{{exp}}" as="e" hint-placeholder-count="3">
+<article class="rise" style="background: #0D110E; border: 1px solid #1C231E; display: grid; grid-template-columns: 18px 1fr; gap: 22px; padding: 28px 26px">
+<span aria-hidden="true" style="border-radius: 9px; background: {{e.c}}; box-shadow: inset 4px 0 6px rgba(255,255,255,0.15), inset -4px 0 6px rgba(0,0,0,0.4)"></span>
+<div>
+<p class="mono" style="margin: 0; font-size: 11px; letter-spacing: 0.14em; color: #8CC63F">CORE {{e.n}}</p>
+<h3 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 700; font-size: 24px; line-height: 1.15; margin: 12px 0 10px">{{e.title}}</h3>
+<p style="margin: 0; font-size: 15px; color: #8C958E">{{e.body}}</p>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section aria-label="Partners" style="border-top: 1px solid #1C231E; border-bottom: 1px solid #1C231E; padding: 56px 0">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px 48px">
+<p class="mono" style="margin: 0; font-size: 12px; letter-spacing: 0.14em; color: #8C958E">WORKING WITH</p>
+<div style="flex: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px">
+<div style="height: 56px; border: 1px dashed #2E3830; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #8C958E">Approved logo</div>
+<div style="height: 56px; border: 1px dashed #2E3830; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #8C958E">Approved logo</div>
+<div style="height: 56px; border: 1px dashed #2E3830; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #8C958E">Approved logo</div>
+<div style="height: 56px; border: 1px dashed #2E3830; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #8C958E">Approved logo</div>
+<div style="height: 56px; border: 1px dashed #2E3830; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #8C958E">Approved logo</div>
+</div>
+</div>
+</section>
+
+<section style="background: #8CC63F; color: #0A0D0B; padding: 120px 0; position: relative; overflow: hidden">
+<svg viewBox="0 0 1440 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"><g fill="none" stroke="#7DB534" stroke-width="1.4"><path d="M900 200 C 900 120, 1040 80, 1140 110 S 1300 220, 1200 280 S 900 300, 900 200 Z"></path><path d="M840 200 C 840 80, 1040 20, 1170 70 S 1380 230, 1240 320 S 840 340, 840 200 Z"></path><path d="M770 200 C 770 30, 1040 -30, 1200 30 S 1450 240, 1280 370 S 770 380, 770 200 Z"></path></g></svg>
+<div class="wrap" style="position: relative; display: flex; flex-wrap: wrap; gap: 32px; align-items: end; justify-content: space-between">
+<div style="flex: 1 1 640px">
+<p class="mono" style="margin: 0 0 20px; font-size: 12px; letter-spacing: 0.14em">STATION 06 / 06 · END OF LINE</p>
+<h2 style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: clamp(2.5rem, 5.5vw, 5rem); line-height: 0.98; letter-spacing: -0.02em; margin: 0">Ready to move your tonnage?</h2>
+<p style="margin: 24px 0 0; max-width: 520px">Tell us your commodity, origin and destination. We reply within one business day.</p>
+</div>
+<a href="AContact.dc.html" style="background: #0A0D0B; color: #F2F1EC; text-decoration: none; font-weight: 600; padding: 18px 28px; border-radius: 2px; display: inline-block">Start a conversation →</a>
+</div>
+</section>
+
+<dc-import name="FFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7100}}'>
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.setCv = (el) => { if (el) this.cv = el; };
+this.setCv2 = (el) => { if (el) this.cv2 = el; };
+this.cur = -1; this.auto = true; this.vis = true; this.offs = []; this.mx = 0; this.my = 0;
+this.OV = { n: 'ROUTE OVERVIEW', name: 'Pit to port, live', body: 'Pick a station to fly the camera along the channel, or let the tour run.', m: 'Mine to vessel', v: 'One accountable channel', x: '01 · Siding design' };
+this.ST = [
+{ n: 'STATION 01 / 06', name: 'Siding design', body: 'End-to-end design starts at the siding, so the whole channel is planned before the first wagon is loaded.', m: 'Siding loading design', v: 'A channel built around your tonnage', x: '02 · Train loading', ll: [27.7, -12.6] },
+{ n: 'STATION 02 / 06', name: 'Train loading', body: 'Train booking and slot management, so loading, departure and path line up.', m: 'Train booking, slots', v: 'Loading and departure status', x: '03 · Rail channel', ll: [28.1, -15.2] },
+{ n: 'STATION 03 / 06', name: 'Rail channel', body: 'Siding-to-port channel modelling, train booking, slot management and loaded turnaround, planned around maintenance windows and neighbouring railways.', m: 'Train booking, slots, turnaround', v: 'Live KPIs per role player', x: '04 · Port off-load', ll: [28.9, -22.0] },
+{ n: 'STATION 04 / 06', name: 'Port off-load', body: 'Off-load at the port is planned against stockpile space and the vessel window.', m: 'Off-load and stockpile space', v: 'Off-load progress, train by train', x: '05 · Stockpile and vessel', ll: [30.9, -27.2] },
+{ n: 'STATION 05 / 06', name: 'Stockpile and vessel', body: 'Stockpile management, stevedoring, vessel chartering and laycan synchronisation.', m: 'Stockpile, stevedoring, chartering', v: 'Laycan against stock position', x: '06 · Customs and land-side', ll: [32.1, -28.85] },
+{ n: 'STATION 06 / 06', name: 'Customs and land-side', body: 'Customs and overseas land-side arrangements, so the cargo clears on the far side as well.', m: 'Customs and land-side', v: 'Hand-over status to the end of the chain', x: 'Back to the overview', ll: [37.2, -29.9] }
+];
+this.FAM = [
+['Mining and minerals', ['Iron ore','Coal','Manganese','Chrome','Magnetite','Copper','Cobalt','Lithium']],
+['Bulk and industrial', ['Cement and lime','Steel','Automotive','Containers']],
+['Energy and chemicals', ['Fuel','Chemicals']],
+['Agriculture and FMCG', ['Timber','Maize and wheat','Barley','Malt','Hops','Fruit','FMCG','Paper']]
+];
+}
+componentDidMount() { this.tries = 0; this.boot(); }
+componentWillUnmount() {
+this.dead = true; clearTimeout(this.tm); cancelAnimationFrame(this.raf); cancelAnimationFrame(this.raf2);
+this.offs.forEach((f) => f());
+if (this.io) this.io.disconnect();
+[this.r, this.r2].forEach((x) => { if (x) x.dispose(); });
+}
+boot() {
+if (!window.THREE || !this.cv || !this.cv2) { if (this.tries++ < 100) this.tm = setTimeout(() => this.boot(), 100); return; }
+this.init(window.THREE); this.init2(window.THREE);
+}
+on(el, ev, fn) { el.addEventListener(ev, fn); this.offs.push(() => el.removeEventListener(ev, fn)); }
+goTo(i, manual) {
+const now = performance.now();
+this.cur = i; this.nextAt = now + 6800;
+if (manual) { this.auto = false; this.resumeAt = now + 25000; }
+const root = this.root; if (!root) return;
+const s = i >= 0 ? this.ST[i] : this.OV;
+const set = (k, v) => { const el = root.querySelector('[data-i="' + k + '"]'); if (el) el.textContent = v; };
+set('n', s.n); set('t', s.name); set('b', s.body); set('m', s.m); set('v', s.v); set('x', s.x);
+root.querySelectorAll('[data-chip]').forEach((el) => el.setAttribute('data-on', +el.getAttribute('data-chip') === i ? '1' : '0'));
+root.querySelectorAll('[data-dk]').forEach((el) => { const on = +el.getAttribute('data-dk') === i; el.setAttribute('data-on', on ? '1' : '0'); el.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+if (this.still && this.draw) this.draw(true);
+}
+init(T) {
+const cv = this.cv, root = cv.closest('section'); this.root = root;
+const r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); this.r = r;
+const pr = Math.min(window.devicePixelRatio || 1, 2); r.setPixelRatio(pr);
+const still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); this.still = still;
+const FOV = 32, scene = new T.Scene(), cam = new T.PerspectiveCamera(FOV, 1, 0.1, 80);
+scene.add(new T.AmbientLight(0xffffff, 0.75));
+const key = new T.DirectionalLight(0xffffff, 0.95); key.position.set(3, 8, 4); scene.add(key);
+const K = 0.36, W = (lo, la) => [(lo - 26) * K, (-la - 21) * K];
+const coast = [[12,-5.5],[24,-8],[30,-8],[34,-9.5],[40.5,-10.6],[40.6,-14.5],[37,-17.5],[36.5,-18.6],[34.9,-19.8],[35.2,-22],[35.5,-24],[33,-25.9],[32.9,-26.8],[32.4,-28.8],[31,-29.9],[29.8,-31.5],[27.9,-33],[25.6,-34],[22,-34.2],[20,-34.8],[18.4,-34],[18,-32],[16.5,-28.6],[15.2,-26.6],[14.5,-23],[11.8,-18],[11.8,-16],[13.5,-12],[13,-9]].map((q) => W(q[0], q[1]));
+const inside = (x, z) => { let c = false; for (let i = 0, j = coast.length - 1; i < coast.length; j = i++) { const a = coast[i], b = coast[j]; if ((a[1] > z) !== (b[1] > z) && x < (b[0] - a[0]) * (z - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; };
+const segD = (x, z, a, b) => { const dx = b[0] - a[0], dz = b[1] - a[1]; let t = ((x - a[0]) * dx + (z - a[1]) * dz) / (dx * dx + dz * dz); t = Math.max(0, Math.min(1, t)); return Math.hypot(x - a[0] - t * dx, z - a[1] - t * dz); };
+const dist = (x, z) => { let m = 9; for (let i = 0; i < coast.length; i++) { const d = segD(x, z, coast[i], coast[(i + 1) % coast.length]); if (d < m) m = d; } return m; };
+const distN = (x, z) => { let m = 9; for (let i = 0; i < 4; i++) { const d = segD(x, z, coast[i], coast[i + 1]); if (d < m) m = d; } return m; };
+const nz = (x) => { if (x <= coast[0][0] || x >= coast[4][0]) return -99; for (let i = 0; i < 4; i++) { const a = coast[i], b = coast[i + 1]; if (x >= a[0] && x <= b[0]) return a[1] + (b[1] - a[1]) * (x - a[0]) / (b[0] - a[0]); } return -99; };
+const hgt = (x, z) => { if (!inside(x, z)) return -0.1; const e = Math.min(1, dist(x, z) / 2.4), s = e * e * (3 - 2 * e); return 0.62 * s + 0.16 * s * Math.sin(x * 1.9 + z * 1.3) * Math.cos(z * 2.1 - x * 0.7) + 0.05 * s * Math.sin(x * 6 + z * 5); };
+const P = [], Lr = [], Rr = [], Fr = [], s0 = 0.085;
+for (let x = -6.1; x <= 6.3; x += s0) for (let z = -5.9; z <= 5.7; z += s0) {
+const jx = x + (Math.random() - 0.5) * 0.03, jz = z + (Math.random() - 0.5) * 0.03;
+if (inside(jx, jz)) { P.push(jx, hgt(jx, jz), jz); Lr.push(1); Rr.push(Math.random()); Fr.push(Math.min(1, distN(jx, jz) / 0.9)); }
+}
+for (let x = -6.1; x <= 6.3; x += 0.3) for (let z = -5.9; z <= 5.7; z += 0.3) {
+const jx = x + (Math.random() - 0.5) * 0.12, jz = z + (Math.random() - 0.5) * 0.12;
+if (!inside(jx, jz) && jz > nz(jx)) { P.push(jx, -0.1, jz); Lr.push(0); Rr.push(Math.random()); Fr.push(1); }
+}
+const pg = new T.BufferGeometry();
+pg.setAttribute('position', new T.BufferAttribute(new Float32Array(P), 3));
+pg.setAttribute('aL', new T.BufferAttribute(new Float32Array(Lr), 1));
+pg.setAttribute('aR', new T.BufferAttribute(new Float32Array(Rr), 1));
+pg.setAttribute('aF', new T.BufferAttribute(new Float32Array(Fr), 1));
+const U = { uTime: { value: 0 }, uPx: { value: 30 }, uMouse: { value: new T.Vector2(99, 99) }, uFocus: { value: new T.Vector3() }, uRad: { value: 6 }, uMax: { value: 6 }, uG: { value: new T.Color(0x8CC63F) } };
+const VS = 'uniform float uTime,uPx,uRad,uMax;uniform vec2 uMouse;uniform vec3 uFocus;attribute float aL,aR,aF;varying float vH,vA,vRing,vM,vL,vF;void main(){vec3 p=position;vL=aL;vF=aF;float dm=distance(p.xz,uMouse);float m=exp(-dm*dm*1.6);vM=m;float df=distance(p.xz,uFocus.xz);float ph=fract(uTime*.26);float ring=exp(-pow((df-ph*uRad)*4.2,2.))*(1.-ph);vRing=ring;if(aL<.5){p.y+=.025*sin(p.x*2.1+uTime*.9+p.z*1.7)+ring*.05;}else{p.y+=m*.2+ring*.1;}vH=position.y;vec4 mv=modelViewMatrix*vec4(p,1.);vA=-mv.z;gl_PointSize=clamp(uPx*(1.+aR*.7+m*.7+ring*.7)/(-mv.z),1.,uMax);gl_Position=projectionMatrix*mv;}';
+const FS = 'uniform vec3 uG;varying float vH,vA,vRing,vM,vL,vF;void main(){vec2 c=gl_PointCoord-.5;float d=length(c);if(d>.5)discard;float f=abs(fract(vH*7.)-.5);float band=smoothstep(.40,.5,f);vec3 land=mix(vec3(.2,.29,.23),uG,band*.95);vec3 sea=vec3(.1,.2,.25);vec3 col=mix(sea,land,vL);col=mix(col,uG*1.3,clamp(vM*.7+vRing*.6,0.,1.));float a=(1.-d*2.)*mix(.5,1.,vL)*(.6+.4*band*vL);a*=vF*clamp(1.-(vA-15.)/16.,0.,1.);a=min(1.,a+(vRing*.5+vM*.35)*vF);gl_FragColor=vec4(col,a);}';
+scene.add(new T.Points(pg, new T.ShaderMaterial({ uniforms: U, vertexShader: VS, fragmentShader: FS, transparent: true, depthWrite: false, blending: T.AdditiveBlending })));
+const cl = coast.slice(4).concat([coast[0]]);
+const coastLine = new T.Line(new T.BufferGeometry().setFromPoints(cl.map((q) => new T.Vector3(q[0], 0.01, q[1]))), new T.LineBasicMaterial({ color: 0x8CC63F, transparent: true, opacity: 0.5 })); scene.add(coastLine);
+const route = (keys) => {
+const c0 = new T.CatmullRomCurve3(keys.map((q) => { const w = W(q[0], q[1]); return new T.Vector3(w[0], 0, w[1]); }), false, 'centripetal');
+const n = Math.max(20, Math.ceil(c0.getLength() / 0.1));
+return new T.CatmullRomCurve3(c0.getSpacedPoints(n).map((p) => new T.Vector3(p.x, hgt(p.x, p.z) + 0.07, p.z)), false, 'centripetal');
+};
+const TV = 'varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}';
+const TF = 'uniform vec3 uCol;uniform float uTime,uLen,uProg,uSpd,uAlpha;varying vec2 vUv;void main(){float f=fract(vUv.x*uLen-uTime*uSpd);float g=exp(-f*6.);float done=1.-smoothstep(uProg-.004,uProg+.004,vUv.x);float k=mix(.3,1.,done);vec3 c=uCol*(.55+g*1.7)*k;float a=(.35+g*.65)*k*uAlpha;gl_FragColor=vec4(c,a);}';
+const mats = [];
+const addRoute = (curve, col, thick, spd, alpha, main) => {
+const len = curve.getLength();
+const m = new T.ShaderMaterial({ uniforms: { uCol: { value: new T.Color(col) }, uTime: U.uTime, uLen: { value: len / 2.6 }, uProg: { value: 9 }, uSpd: { value: spd }, uAlpha: { value: alpha } }, vertexShader: TV, fragmentShader: TF, transparent: true, depthWrite: false, blending: T.AdditiveBlending });
+scene.add(new T.Mesh(new T.TubeGeometry(curve, Math.ceil(len / 0.06), thick, 6, false), m));
+scene.add(new T.Mesh(new T.TubeGeometry(curve, Math.ceil(len / 0.12), thick * 3.2, 6, false), new T.MeshBasicMaterial({ color: col, transparent: true, opacity: main ? 0.1 : 0.06, depthWrite: false, blending: T.AdditiveBlending })));
+return m;
+};
+const GREEN = 0x8CC63F, RUST = 0xF2F1EC;
+const mainC = route([[27.7,-12.6],[28.1,-15.2],[27.9,-18.4],[28.9,-22],[29.4,-25.2],[30.9,-27.2],[31.5,-28.3],[32.1,-28.85],[34.5,-29.4],[37.2,-29.9],[41.5,-30.6]]);
+const mainM = addRoute(mainC, GREEN, 0.034, 0.12, 1, true);
+const others = [
+[[[22.9,-27.6],[20.6,-29.3],[18.9,-31.4],[18.2,-33]], GREEN],
+[[[22.9,-27.6],[24.2,-30.2],[25.1,-32.4],[25.6,-33.7]], GREEN],
+[[[29.4,-25.2],[30.6,-25.7],[31.8,-26],[32.6,-26.1]], GREEN],
+[[[29.4,-25.2],[29.9,-27.6],[30.5,-29],[31,-29.9]], GREEN],
+[[[28.1,-15.2],[30.5,-17.4],[33,-19.2],[34.8,-19.8]], RUST],
+[[[22.9,-27.6],[25.4,-26.4],[27.6,-26],[29.4,-25.2]], GREEN]
+].map((o) => { const c = route(o[0]); addRoute(c, o[1], 0.018, 0.1, 0.8, false); return { c, col: o[1] }; });
+const bone = new T.MeshBasicMaterial({ color: 0xF2F1EC }), gmat = new T.MeshBasicMaterial({ color: GREEN });
+[[22.9,-27.6],[29.4,-25.2]].forEach((q) => { const w = W(q[0], q[1]), y = hgt(w[0], w[1]); const m = new T.Mesh(new T.BoxGeometry(0.1, 0.1, 0.1), bone); m.position.set(w[0], y + 0.1, w[1]); scene.add(m); const b = new T.Mesh(new T.CylinderGeometry(0.01, 0.01, 0.9, 6), new T.MeshBasicMaterial({ color: GREEN, transparent: true, opacity: 0.3, depthWrite: false, blending: T.AdditiveBlending })); b.position.set(w[0], y + 0.5, w[1]); scene.add(b); });
+const ringsA = [];
+[[18.2,-33],[25.6,-33.7],[32.6,-26.1],[31,-29.9],[34.8,-19.8]].forEach((q) => { const w = W(q[0], q[1]); [0, 0.5].forEach((o) => { const rg = new T.Mesh(new T.TorusGeometry(0.15, 0.015, 6, 32), new T.MeshBasicMaterial({ color: GREEN, transparent: true, opacity: 0.6, depthWrite: false, blending: T.AdditiveBlending })); rg.rotation.x = -Math.PI / 2; rg.position.set(w[0], 0.05, w[1]); scene.add(rg); ringsA.push({ rg, o }); }); });
+const sNear = mainC.getSpacedPoints(800);
+const stn = this.ST.map((s, i) => {
+const w = W(s.ll[0], s.ll[1]); let bi = 0, bd = 1e9;
+sNear.forEach((p, k) => { const d = (p.x - w[0]) * (p.x - w[0]) + (p.z - w[1]) * (p.z - w[1]); if (d < bd) { bd = d; bi = k; } });
+const u = bi / 800, pos = mainC.getPointAt(u);
+const g = new T.Group(); g.position.copy(pos); scene.add(g);
+const ring = new T.Mesh(new T.TorusGeometry(0.14, 0.02, 8, 36), gmat); ring.rotation.x = -Math.PI / 2; g.add(ring);
+const beamM = new T.MeshBasicMaterial({ color: GREEN, transparent: true, opacity: 0.4, depthWrite: false, blending: T.AdditiveBlending });
+const beam = new T.Mesh(new T.CylinderGeometry(0.008, 0.008, 1.0, 6), beamM); beam.position.y = 0.5; g.add(beam);
+const cap = new T.Mesh(new T.SphereGeometry(0.035, 12, 12), bone); cap.position.y = 1.0; g.add(cap);
+return { pos, u, g, ring, beamM, cap, s: 1, i };
+});
+const dark = new T.MeshStandardMaterial({ color: 0x2A332D, roughness: 0.8, flatShading: true });
+const rustM = new T.MeshStandardMaterial({ color: 0xF2F1EC, roughness: 0.8, flatShading: true });
+const plumM = new T.MeshStandardMaterial({ color: 0x8C958E, roughness: 0.8, flatShading: true });
+const crane = new T.Group(); const p5 = stn[4].pos;
+crane.position.set(p5.x - 0.1, p5.y, p5.z - 0.05);
+[[-0.12, 0], [0.12, 0]].forEach((q) => { const l = new T.Mesh(new T.BoxGeometry(0.02, 0.36, 0.02), gmat); l.position.set(q[0], 0.18, q[1]); crane.add(l); });
+const beamB = new T.Mesh(new T.BoxGeometry(0.5, 0.025, 0.03), gmat); beamB.position.set(0.1, 0.36, 0); crane.add(beamB); scene.add(crane);
+[[-0.3, 0.16, 0.1, dark], [-0.18, 0.2, 0.09, rustM], [-0.38, 0.28, 0.08, plumM]].forEach((q) => { const c = new T.Mesh(new T.ConeGeometry(q[2], q[2] * 1.1, 7), q[3]); c.position.set(p5.x + q[0] - 0.1, p5.y + q[2] * 0.5, p5.z + q[1]); scene.add(c); });
+const p1 = stn[0].pos;
+const pit = new T.Mesh(new T.CylinderGeometry(0.2, 0.12, 0.05, 14), new T.MeshBasicMaterial({ color: 0x050605 })); pit.position.set(p1.x, p1.y - 0.02, p1.z); scene.add(pit);
+const locM = new T.MeshStandardMaterial({ color: 0x8CC63F, roughness: 0.6, flatShading: true }), wagM = new T.MeshStandardMaterial({ color: 0x3A443C, roughness: 0.8, flatShading: true });
+const wagG = new T.BoxGeometry(0.05, 0.04, 0.09), locG = new T.BoxGeometry(0.06, 0.06, 0.12), oreG = new T.BoxGeometry(0.04, 0.016, 0.07);
+const oreCols = [0xF2F1EC, 0x1A1D1B, 0x8C958E, 0xB5E07A].map((c) => new T.MeshStandardMaterial({ color: c, roughness: 0.9, flatShading: true }));
+const trains = [];
+const addTrain = (curve, off, spd, oi) => {
+const len = curve.getLength(), cars = [];
+for (let i = 0; i < 10; i++) { const m = new T.Mesh(i === 0 ? locG : wagG, i === 0 ? locM : wagM); if (i > 0) { const o = new T.Mesh(oreG, oreCols[oi % 4]); o.position.y = 0.026; m.add(o); } scene.add(m); cars.push(m); }
+trains.push({ curve, len, cars, off, spd });
+};
+addTrain(mainC, 0.02, 0.016, 0); addTrain(mainC, 0.5, 0.016, 1);
+others.forEach((o, i) => addTrain(o.c, i * 0.17, 0.034, i + 2));
+const hullS = new T.Shape(); hullS.moveTo(-0.34, 0); hullS.lineTo(0.3, 0); hullS.lineTo(0.44, 0.07); hullS.lineTo(-0.34, 0.07); hullS.closePath();
+const hullG = new T.ExtrudeGeometry(hullS, { depth: 0.14, bevelEnabled: false }); hullG.translate(0, 0, -0.07); hullG.rotateY(-Math.PI / 2);
+const ship = new T.Group(); ship.add(new T.Mesh(hullG, dark));
+[-0.18, -0.02, 0.14].forEach((z, k) => { const h = new T.Mesh(new T.BoxGeometry(0.1, 0.05, 0.12), k === 1 ? rustM : plumM); h.position.set(0, 0.095, z); ship.add(h); });
+const br = new T.Mesh(new T.BoxGeometry(0.1, 0.1, 0.07), new T.MeshStandardMaterial({ color: 0xF2F1EC, roughness: 0.7, flatShading: true })); br.position.set(0, 0.12, -0.28); ship.add(br); scene.add(ship);
+const sea = route([[32.1,-28.85],[34.5,-29.4],[37.2,-29.9],[41.5,-30.6]]);
+const tmp = new T.Vector3(), tmp2 = new T.Vector3(), rc = new T.Raycaster(), plane = new T.Plane(new T.Vector3(0, 1, 0), 0), hit = new T.Vector3(), ndc = new T.Vector2(), mouse = new T.Vector2(99, 99);
+const ovPos = new T.Vector3(0, 14.6, 10.8), ovLook = new T.Vector3(0.2, 0, 1.2), cp = ovPos.clone(), cl2 = ovLook.clone(), tp = new T.Vector3(), tl = new T.Vector3(), foc = new T.Vector3();
+const chips = [].slice.call(root.querySelectorAll('[data-chip]')), cofs = [0, 0, 0, 0, -30, 0];
+let prog = 1, last = performance.now(), W2 = 1, H2 = 1, hasM = false;
+const t0 = performance.now(); this.nextAt = t0 + 3600;
+const size = () => {
+W2 = cv.clientWidth; H2 = cv.clientHeight; if (!W2 || !H2) return;
+r.setSize(W2, H2, false); cam.aspect = W2 / H2;
+if (W2 > 880) cam.setViewOffset(W2, H2, -W2 * 0.14, 0, W2, H2); else cam.clearViewOffset();
+cam.updateProjectionMatrix();
+U.uPx.value = 0.042 * H2 * pr / (2 * Math.tan(FOV * Math.PI / 360)); U.uMax.value = 5.5 * pr;
+if (still && this.draw) this.draw(true);
+};
+this.onR = size; this.on(window, 'resize', size);
+const onMove = (e) => { const b = cv.getBoundingClientRect(); ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1); this.mx = ndc.x; this.my = ndc.y; hasM = true; if (still) this.draw(true); };
+const onLeave = () => { hasM = false; this.mx = 0; this.my = 0; mouse.set(99, 99); U.uMouse.value.set(99, 99); };
+this.on(root, 'pointermove', onMove); this.on(root, 'pointerleave', onLeave);
+const draw = (force) => {
+const now = performance.now(), dt = force ? 1 : Math.min(0.05, (now - last) / 1000); last = now;
+const t = still ? 4 : (now - t0) / 1000; U.uTime.value = t;
+if (!still) {
+if (!this.auto && now > this.resumeAt) { this.auto = true; this.nextAt = now + 3000; }
+if (this.auto && now > this.nextAt) this.goTo(this.cur >= 5 ? -1 : this.cur + 1, false);
+}
+const i = this.cur, k = still ? 1 : 1 - Math.exp(-dt * 2.3);
+if (i < 0) { tp.copy(ovPos); tp.x += still ? 0 : Math.sin(t * 0.1) * 0.9; tl.copy(ovLook); foc.set(0.3, 0, 0.2); U.uRad.value += (7 - U.uRad.value) * k; }
+else { const S = stn[i], a = -0.6 + i * 0.22 + (still ? 0 : Math.sin(t * 0.14) * 0.35); tl.copy(S.pos); tl.y += 0.15; tp.set(S.pos.x + Math.sin(a) * 6.2, S.pos.y + 3.9, S.pos.z + Math.cos(a) * 6.2); foc.copy(S.pos); U.uRad.value += (3.2 - U.uRad.value) * k; }
+tp.x += this.mx * 0.5; tp.y -= this.my * 0.28;
+cp.lerp(tp, k); cl2.lerp(tl, k); cam.position.copy(cp); cam.lookAt(cl2);
+U.uFocus.value.lerp(foc, k);
+if (hasM) { rc.setFromCamera(ndc, cam); if (rc.ray.intersectPlane(plane, hit)) { mouse.x += (hit.x - mouse.x) * 0.25; mouse.y += (hit.z - mouse.y) * 0.25; if (mouse.x > 50) mouse.set(hit.x, hit.z); U.uMouse.value.copy(mouse); } }
+const progT = i < 0 ? 1.01 : stn[i].u; prog += (progT - prog) * k; mainM.uniforms.uProg.value = prog;
+stn.forEach((S, j) => { const on = j === i, tgt = on ? 1.4 : 1; S.s += (tgt - S.s) * k; S.ring.scale.setScalar(S.s * (on && !still ? 1 + 0.1 * Math.sin(t * 4) : 1)); S.beamM.opacity = on ? 0.85 : 0.35; S.cap.scale.setScalar(on ? 1.4 : 1); });
+trains.forEach((tr) => { for (let c = 0; c < tr.cars.length; c++) { const u0 = ((t * tr.spd + tr.off - c * 0.115 / tr.len) % 1 + 1) % 1, m = tr.cars[c]; tr.curve.getPointAt(u0, tmp); m.position.copy(tmp); m.position.y += 0.04; tr.curve.getPointAt(Math.min(1, u0 + 0.004), tmp2); tmp2.y += 0.04; if (tmp2.distanceToSquared(m.position) > 1e-8) m.lookAt(tmp2); } });
+const su = still ? 0.35 : (t * 0.032) % 1; sea.getPointAt(su, tmp); ship.position.set(tmp.x, tmp.y + 0.03 + Math.sin(t * 1.4) * 0.012, tmp.z); sea.getPointAt(Math.min(1, su + 0.01), tmp2); tmp2.y = ship.position.y; ship.lookAt(tmp2); const sc = still ? 1 : Math.min(1, su * 12) * Math.min(1, (1 - su) * 12); ship.scale.setScalar(Math.max(0.001, sc));
+ringsA.forEach((o) => { const ph = still ? 0.3 + o.o * 0.3 : (t * 0.35 + o.o) % 1; o.rg.scale.setScalar(1 + ph * 2.4); o.rg.material.opacity = (1 - ph) * 0.65; });
+chips.forEach((el, j) => { const S = stn[j]; tmp.copy(S.pos); tmp.y += 1.2; tmp.project(cam); const x = (tmp.x * 0.5 + 0.5) * W2, y = (-tmp.y * 0.5 + 0.5) * H2 + cofs[j]; const vis = tmp.z < 1 && x > 20 && x < W2 - 20 && y > 100 && y < H2 - 150; el.style.transform = 'translate(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px) translate(-50%,-100%)'; el.style.opacity = vis ? '1' : '0'; });
+r.render(scene, cam);
+};
+this.draw = draw;
+this.io = new IntersectionObserver((es) => { this.vis = es[0].isIntersecting; }, { threshold: 0 }); this.io.observe(root);
+size(); this.goTo(-1, false); this.nextAt = performance.now() + 3600;
+const loop = () => { if (this.dead) return; this.raf = requestAnimationFrame(loop); if (!this.vis || document.hidden) { last = performance.now(); return; } draw(false); };
+if (still) draw(true); else loop();
+}
+init2(T) {
+const cv = this.cv2, box = cv.parentNode;
+const r = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); this.r2 = r; r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+const still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+const scene = new T.Scene(), cam = new T.PerspectiveCamera(30, 1, 0.1, 80); cam.position.set(0, 9.6, 17); cam.lookAt(0, 0, 0.2);
+scene.fog = new T.Fog(0x0A0D0B, 24, 42);
+scene.add(new T.HemisphereLight(0xffffff, 0x2a3a28, 0.7));
+const key = new T.DirectionalLight(0xffffff, 1.05); key.position.set(4, 8, 6); scene.add(key);
+const rim = new T.DirectionalLight(0x8CC63F, 0.9); rim.position.set(-6, 3, -6); scene.add(rim);
+const rnd = (s) => { const x = Math.sin(s * 12.9898 + 4.1) * 43758.5453; return x - Math.floor(x); };
+const mat = (c, o) => new T.MeshStandardMaterial(Object.assign({ color: c, roughness: 0.7, metalness: 0.1, flatShading: true }, o || {}));
+const rock = (seed, sx, sy, sz, m, det, amp, bands) => {
+const g = new T.IcosahedronGeometry(1, det), p = g.attributes.position, cols = bands ? new Float32Array(p.count * 3) : null;
+const c1 = bands ? new T.Color(bands[0]) : null, c2 = bands ? new T.Color(bands[1]) : null;
+for (let i = 0; i < p.count; i++) {
+const x = p.getX(i), y = p.getY(i), z = p.getZ(i), h = Math.sin(x * 127.1 + y * 311.7 + z * 74.7 + seed * 19.3) * 43758.5453, k = 1 + ((h - Math.floor(h)) - 0.5) * (amp || 0.5);
+p.setXYZ(i, x * k * sx, y * k * sy, z * k * sz);
+if (bands) { const t = 0.5 + 0.5 * Math.sin(y * 7 + x * 2); cols[i * 3] = c1.r * t + c2.r * (1 - t); cols[i * 3 + 1] = c1.g * t + c2.g * (1 - t); cols[i * 3 + 2] = c1.b * t + c2.b * (1 - t); }
+}
+g.computeVertexNormals(); if (bands) g.setAttribute('color', new T.BufferAttribute(cols, 3));
+return new T.Mesh(g, m);
+};
+const grp = (...ms) => { const g = new T.Group(); ms.forEach((m) => g.add(m)); return g; };
+const at = (m, x, y, z, rx, ry, rz) => { m.position.set(x, y, z); m.rotation.set(rx || 0, ry || 0, rz || 0); return m; };
+const cyl = (rt, rb, h, seg, m) => new T.Mesh(new T.CylinderGeometry(rt, rb, h, seg), m);
+const bx = (w, h, d, m) => new T.Mesh(new T.BoxGeometry(w, h, d), m);
+const sph = (r2, m, sx, sy, sz) => { const s = new T.Mesh(new T.SphereGeometry(r2, 12, 10), m); s.scale.set(sx || 1, sy || 1, sz || 1); return s; };
+const GREEN = 0x8CC63F;
+const B = {
+'Iron ore': () => grp(rock(1, 1, 0.8, 0.9, mat(0x444a46, { metalness: 0.5, roughness: 0.45 }), 1, 0.55), at(rock(2, 0.5, 0.4, 0.45, mat(0x555c57, { metalness: 0.5, roughness: 0.4 }), 1, 0.5), 0.9, -0.3, 0.4)),
+'Coal': () => grp(rock(3, 1, 0.85, 1, mat(0x1c201e, { roughness: 0.22, metalness: 0.25 }), 0, 0.7), at(rock(4, 0.55, 0.5, 0.5, mat(0x0e1110, { roughness: 0.22, metalness: 0.25 }), 0, 0.7), 1, -0.3, 0.3), at(rock(5, 0.4, 0.4, 0.4, mat(0x161a18, { roughness: 0.22, metalness: 0.25 }), 0, 0.7), -0.8, -0.4, 0.5)),
+'Manganese': () => { const g = new T.Group(), m = mat(0x4f5651, { flatShading: false, roughness: 0.35, metalness: 0.3 }); for (let i = 0; i < 8; i++) g.add(at(rock(10 + i, 0.4 + rnd(i) * 0.25, 0.4 + rnd(i + 9) * 0.2, 0.4 + rnd(i + 3) * 0.2, m, 2, 0.35), (rnd(i + 1) - 0.5) * 1.4, (rnd(i + 5) - 0.5) * 0.9, (rnd(i + 7) - 0.5) * 1.2)); return g; },
+'Chrome': () => grp(rock(21, 1, 0.9, 0.8, mat(0xa3aba5, { metalness: 0.75, roughness: 0.28 }), 1, 0.6), at(rock(22, 0.45, 0.4, 0.4, mat(0xb8c0ba, { metalness: 0.75, roughness: 0.25 }), 1, 0.6), -0.9, -0.3, 0.3)),
+'Magnetite': () => { const g = new T.Group(), m = mat(0x343a36, { metalness: 0.6, roughness: 0.25 }); [[0, 0, 0, 0.55], [0.6, -0.1, 0.3, 0.38], [-0.55, 0.1, 0.25, 0.34], [0.1, 0.35, -0.4, 0.3]].forEach((q, i) => { const o = new T.Mesh(new T.OctahedronGeometry(q[3]), m); o.position.set(q[0], q[1], q[2]); o.rotation.set(rnd(i) * 3, rnd(i + 4) * 3, rnd(i + 8) * 3); g.add(o); }); return g; },
+'Copper': () => grp(rock(31, 1, 0.85, 0.85, mat(0xffffff, { vertexColors: true, roughness: 0.5 }), 1, 0.5, [0x7fb03a, 0x2f5a1a]), at(rock(32, 0.4, 0.35, 0.35, mat(0xffffff, { vertexColors: true, roughness: 0.5 }), 1, 0.5, [0x8CC63F, 0x2f5a1a]), 0.85, -0.3, 0.3)),
+'Cobalt': () => { const g = new T.Group(); g.add(rock(41, 1, 0.8, 0.85, mat(0x2f3a33, { roughness: 0.55, metalness: 0.2 }), 1, 0.55)); const w = mat(0xe4e9e1, { roughness: 0.35 }); for (let i = 0; i < 6; i++) g.add(at(rock(50 + i, 0.14, 0.14, 0.14, w, 0, 0.4), (rnd(i + 2) - 0.5) * 1.3, (rnd(i + 6) - 0.2) * 0.7, (rnd(i + 11) - 0.2) * 0.9)); return g; },
+'Lithium': () => { const g = new T.Group(), m = mat(0xf2f1ec, { roughness: 0.3 }); for (let i = 0; i < 6; i++) { const c = cyl(0.12, 0.12, 0.9 + rnd(i) * 0.5, 6, m); c.position.set((rnd(i + 3) - 0.5) * 0.9, (rnd(i + 5) - 0.5) * 0.5, (rnd(i + 8) - 0.5) * 0.7); c.rotation.set(rnd(i + 2) * 2.4, rnd(i + 4) * 3, rnd(i + 6) * 2.4); g.add(c); } return g; },
+'Cement and lime': () => grp(rock(61, 1, 0.75, 0.9, mat(0xe6e8e2, { roughness: 0.95 }), 1, 0.4), at(rock(62, 0.5, 0.4, 0.45, mat(0xd9dcd5, { roughness: 0.95 }), 1, 0.4), 0.9, -0.3, 0.3), at(rock(63, 0.35, 0.3, 0.3, mat(0xf2f3ee, { roughness: 0.95 }), 1, 0.4), -0.8, -0.35, 0.4)),
+'Steel': () => { const g = new T.Group(), m = mat(0xbac1bb, { metalness: 0.55, roughness: 0.32, flatShading: false }); const o = new T.Mesh(new T.CylinderGeometry(0.8, 0.8, 0.7, 40, 1, true), m); const inn = new T.Mesh(new T.CylinderGeometry(0.36, 0.36, 0.7, 28, 1, true), mat(0x6b736d, { side: T.BackSide, flatShading: false })); g.add(o, inn); [0.35, -0.35].forEach((y) => { const rg = new T.Mesh(new T.RingGeometry(0.36, 0.8, 40), mat(0xd5dbd5, { side: T.DoubleSide, metalness: 0.5, roughness: 0.3, flatShading: false })); rg.rotation.x = -Math.PI / 2; rg.position.y = y; g.add(rg); }); [-0.2, 0, 0.2].forEach((y) => { const t = new T.Mesh(new T.TorusGeometry(0.8, 0.012, 6, 48), mat(0x7e8780, { flatShading: false })); t.rotation.x = Math.PI / 2; t.position.y = y; g.add(t); }); g.rotation.x = 0.5; return g; },
+'Automotive': () => { const g = new T.Group(), body = mat(0xf2f1ec, { roughness: 0.35, metalness: 0.2 }), dk = mat(0x131715, { roughness: 0.5 }); g.add(bx(1.8, 0.36, 0.8, body), at(bx(0.95, 0.34, 0.7, mat(0x1c2220, { roughness: 0.2, metalness: 0.4 })), -0.1, 0.34, 0), at(bx(0.9, 0.05, 0.72, body), -0.1, 0.53, 0), at(bx(1.82, 0.05, 0.82, mat(GREEN, { roughness: 0.4 })), 0, 0.02, 0)); [[-0.58, 0.4], [0.58, 0.4], [-0.58, -0.4], [0.58, -0.4]].forEach((q) => g.add(at(cyl(0.2, 0.2, 0.14, 14, dk), q[0], -0.2, q[1], Math.PI / 2))); return g; },
+'Containers': () => { const g = new T.Group(), m = mat(GREEN, { roughness: 0.55, flatShading: false }), d = mat(0x4d7a1e, { roughness: 0.6, flatShading: false }); g.add(bx(1.7, 0.72, 0.72, m)); for (let i = 0; i < 12; i++) g.add(at(bx(0.04, 0.68, 0.76, d), -0.75 + i * 0.136, 0, 0)); g.add(at(bx(0.06, 0.74, 0.74, mat(0x0A0D0B, { flatShading: false })), 0.86, 0, 0)); [[-0.85, 0.36, 0.36], [0.85, 0.36, 0.36], [-0.85, 0.36, -0.36], [0.85, 0.36, -0.36]].forEach((q) => g.add(at(bx(0.1, 0.1, 0.1, mat(0xdfe4dc)), q[0], q[1], q[2]))); return g; },
+'Fuel': () => { const g = new T.Group(), m = mat(0x1a1f1c, { roughness: 0.4, metalness: 0.4, flatShading: false }); g.add(cyl(0.45, 0.45, 0.95, 28, m)); [-0.28, 0, 0.28].forEach((y) => { const t = new T.Mesh(new T.TorusGeometry(0.455, 0.025, 6, 32), mat(GREEN, { flatShading: false })); t.rotation.x = Math.PI / 2; t.position.y = y; g.add(t); }); g.add(at(cyl(0.38, 0.38, 0.03, 24, mat(0x2b322e, { flatShading: false })), 0, 0.49, 0)); g.add(at(cyl(0.06, 0.06, 0.06, 10, mat(GREEN)), 0.15, 0.52, 0.1)); return g; },
+'Chemicals': () => { const g = new T.Group(), m = mat(0xeef0ea, { roughness: 0.35, flatShading: false }); g.add(sph(0.62, m)); const t = new T.Mesh(new T.TorusGeometry(0.62, 0.02, 6, 40), mat(GREEN, { flatShading: false })); t.rotation.x = Math.PI / 2; g.add(t); [[0.35, 0.35], [-0.35, 0.35], [0.35, -0.35], [-0.35, -0.35]].forEach((q) => g.add(at(cyl(0.04, 0.04, 0.5, 6, mat(0x8C958E)), q[0], -0.62, q[1]))); return g; },
+'Timber': () => { const g = new T.Group(), bark = mat(0x4b4f47, { roughness: 0.9 }), endM = mat(0xdcd8c6, { roughness: 0.8, flatShading: false }); [[0, 0.22, 0], [0.4, -0.18, 0], [-0.4, -0.18, 0]].forEach((q) => { const lg = new T.Group(); lg.add(cyl(0.32, 0.32, 1.5, 12, bark)); [0.76, -0.76].forEach((y) => { const e = new T.Mesh(new T.CircleGeometry(0.31, 20), endM); e.rotation.x = y > 0 ? -Math.PI / 2 : Math.PI / 2; e.position.y = y; lg.add(e); const rg = new T.Mesh(new T.RingGeometry(0.12, 0.14, 20), mat(0x8a8672, { side: T.DoubleSide, flatShading: false })); rg.rotation.x = e.rotation.x; rg.position.y = y * 1.002; lg.add(rg); }); lg.rotation.z = Math.PI / 2; lg.position.set(0, q[1], q[0]); g.add(lg); }); return g; },
+'Maize and wheat': () => { const g = new T.Group(), m = mat(0xe4e2bd, { roughness: 0.5, flatShading: false }); for (let i = 0; i < 16; i++) g.add(at(sph(0.2, m, 1, 1.3, 1), (rnd(i) - 0.5) * 1.1, (rnd(i + 3) - 0.5) * 0.9, (rnd(i + 6) - 0.5) * 0.9, rnd(i + 9) * 3, rnd(i + 2) * 3, 0)); return g; },
+'Barley': () => { const g = new T.Group(), m = mat(0xcfcca4, { roughness: 0.5, flatShading: false }); for (let i = 0; i < 14; i++) g.add(at(sph(0.17, m, 2.2, 0.8, 0.8), (rnd(i + 4) - 0.5) * 1.1, (rnd(i + 5) - 0.5) * 0.8, (rnd(i + 7) - 0.5) * 0.9, rnd(i + 2) * 3, rnd(i + 8) * 3, rnd(i + 1) * 3)); return g; },
+'Malt': () => { const g = new T.Group(), m = mat(0x8e8d6c, { roughness: 0.6, flatShading: false }); for (let i = 0; i < 14; i++) g.add(at(sph(0.17, m, 2, 0.85, 0.85), (rnd(i + 14) - 0.5) * 1.1, (rnd(i + 15) - 0.5) * 0.8, (rnd(i + 17) - 0.5) * 0.9, rnd(i + 12) * 3, rnd(i + 18) * 3, rnd(i + 11) * 3)); return g; },
+'Hops': () => { const g = new T.Group(), m = mat(GREEN, { roughness: 0.5 }), d = mat(0x5b8a22, { roughness: 0.5 }); [[0, 0, 0, 1], [0.5, -0.1, 0.2, 0.8], [-0.45, -0.05, 0.15, 0.85], [0.05, 0.1, -0.45, 0.75]].forEach((q, i) => { const c = new T.Mesh(new T.ConeGeometry(0.28 * q[3], 0.8 * q[3], 8), i % 2 ? d : m); c.rotation.x = Math.PI; c.position.set(q[0], q[1], q[2]); c.rotation.z = (rnd(i) - 0.5) * 0.6; g.add(c); g.add(at(cyl(0.015, 0.015, 0.25, 5, mat(0x2f5a1a)), q[0], q[1] + 0.5 * q[3], q[2])); }); return g; },
+'Fruit': () => { const g = new T.Group(); g.add(sph(0.62, mat(0xa8d957, { roughness: 0.35, flatShading: false }))); g.add(at(cyl(0.03, 0.03, 0.3, 6, mat(0x3b4a2a)), 0, 0.68, 0, 0.2)); const l = sph(0.2, mat(0x5b8a22, { flatShading: false }), 1.6, 0.18, 1); l.position.set(0.22, 0.78, 0); l.rotation.z = 0.4; g.add(l); return g; },
+'FMCG': () => { const g = new T.Group(), w = mat(0xf2f1ec, { roughness: 0.5 }), gr = mat(GREEN, { roughness: 0.5 }); g.add(at(bx(0.9, 0.5, 0.65, w), -0.35, -0.25, 0), at(bx(0.92, 0.12, 0.67, gr), -0.35, -0.25, 0), at(bx(0.8, 0.45, 0.6, w), 0.45, -0.27, 0.1), at(bx(0.82, 0.1, 0.62, gr), 0.45, -0.27, 0.1), at(bx(0.75, 0.42, 0.55, w), 0.0, 0.2, 0, 0, 0.3), at(bx(0.77, 0.09, 0.57, gr), 0.0, 0.2, 0, 0, 0.3)); return g; },
+'Paper': () => { const g = new T.Group(), m = mat(0xf2f1ec, { roughness: 0.7, flatShading: false }); g.add(cyl(0.7, 0.7, 0.9, 40, m)); const h = cyl(0.22, 0.22, 0.92, 20, mat(0x1b201d, { flatShading: false })); g.add(h); [-0.3, 0, 0.3].forEach((y) => { const t = new T.Mesh(new T.TorusGeometry(0.7, 0.006, 4, 48), mat(0xb5bab3, { flatShading: false })); t.rotation.x = Math.PI / 2; t.position.y = y; g.add(t); }); g.rotation.x = 0.7; return g; }
+};
+const names = [].concat.apply([], this.FAM.map((f) => f[1])), objs = [], lem = (a, th) => { const s = Math.sin(th), c = Math.cos(th), d = 1 + s * s; return [a * c / d, 1.9 * a * s * c / d]; };
+const A = 7.4;
+names.forEach((nm, i) => {
+const inner = B[nm](), bb = new T.Box3().setFromObject(inner), sz = new T.Vector3(), ct = new T.Vector3(); bb.getSize(sz); bb.getCenter(ct);
+const k = 1.3 / Math.max(sz.x, sz.y, sz.z); inner.scale.setScalar(k); inner.position.copy(ct).multiplyScalar(-k);
+const o = new T.Group(); o.add(inner); o.userData = { name: nm, fam: this.FAM.find((f) => f[1].indexOf(nm) >= 0)[0], gi: i, mats: [] };
+inner.traverse((c) => { if (c.material && c.material.emissive) { c.material.emissiveIntensity = 0; c.material.emissive = new T.Color(GREEN); o.userData.mats.push(c.material); } });
+scene.add(o); objs.push(o);
+});
+const pts = []; for (let i = 0; i <= 300; i++) { const q = lem(A, i / 300 * Math.PI * 2); pts.push(new T.Vector3(q[0], 0, q[1])); }
+scene.add(new T.Line(new T.BufferGeometry().setFromPoints(pts), new T.LineBasicMaterial({ color: GREEN, transparent: true, opacity: 0.22 })));
+const rc = new T.Raycaster(), ndc = new T.Vector2(); let hov = -1;
+const cap = box.querySelector('[data-cap]'), def = 'HOVER A COMMODITY TO READ ITS NAME';
+const setCap = (i) => { if (!cap) return; cap.textContent = i < 0 ? def : (objs[i].userData.name + ' · ' + objs[i].userData.fam).toUpperCase(); cap.style.color = i < 0 ? '#8C958E' : '#8CC63F'; };
+const size = () => { const w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return; r.setSize(w, h, false); cam.aspect = w / h; cam.position.z = w < 900 ? 25 : 17; cam.updateProjectionMatrix(); if (still && this.draw2) this.draw2(0, true); };
+this.on(window, 'resize', size);
+const pick = (e) => { const b = cv.getBoundingClientRect(); ndc.set(((e.clientX - b.left) / b.width) * 2 - 1, -((e.clientY - b.top) / b.height) * 2 + 1); rc.setFromCamera(ndc, cam); const h = rc.intersectObjects(objs, true); let n = -1; if (h.length) { let q = h[0].object; while (q && q.userData.gi === undefined) q = q.parent; if (q) n = q.userData.gi; } if (n !== hov) { hov = n; setCap(n); cv.style.cursor = n >= 0 ? 'pointer' : 'default'; } if (still) this.draw2(0, true); };
+const leave = () => { hov = -1; setCap(-1); cv.style.cursor = 'default'; if (still) this.draw2(0, true); };
+this.on(cv, 'pointermove', pick); this.on(cv, 'pointerleave', leave);
+let vis2 = true, last = performance.now(); const t0 = last;
+const draw2 = (x, force) => {
+const now = performance.now(), dt = force ? 1 : Math.min(0.05, (now - last) / 1000); last = now; const t = still ? 2 : (now - t0) / 1000, k = still ? 1 : 1 - Math.exp(-dt * 8);
+objs.forEach((o, i) => { const th = t * 0.11 + i * (Math.PI * 2 / objs.length), q = lem(A, th), isH = i === hov; o.position.set(q[0], Math.sin(th * 2 + i) * 0.55 + Math.sin(t * 0.8 + i * 1.7) * 0.12, q[1]); o.rotation.y = t * 0.5 + i; o.rotation.x = Math.sin(t * 0.3 + i) * 0.5; const ts = isH ? 1.45 : 1; const s = o.scale.x + (ts - o.scale.x) * k; o.scale.setScalar(s); o.userData.mats.forEach((m) => { m.emissiveIntensity += ((isH ? 0.55 : 0) - m.emissiveIntensity) * k; }); });
+r.render(scene, cam);
+};
+this.draw2 = draw2;
+this.io2 = new IntersectionObserver((es) => { vis2 = es[0].isIntersecting; }, { threshold: 0 }); this.io2.observe(box); this.offs.push(() => this.io2.disconnect());
+size();
+const loop = () => { if (this.dead) return; this.raf2 = requestAnimationFrame(loop); if (!vis2 || document.hidden) { last = performance.now(); return; } draw2(0, false); };
+if (still) draw2(0, true); else loop();
+}
+renderVals() {
+const exp = [
+['01','National rail','Executive experience inside the national freight rail operator, through a record-tonnage year.','#8CC63F'],
+['02','Ports and terminals','First-hand knowledge of bulk terminals, stockpiles, stevedoring and vessel loading.','#F2F1EC'],
+['03','Across borders','Working knowledge of SADC rail and port interchange, from the Copperbelt to the coast.','#5A6A5E']
+].map(([n, title, body, c]) => ({ n, title, body, c }));
+const tiles = [
+['01','Rail channel design','Siding-to-port modelling, train booking, slot management and loaded turnaround.','M7 3h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM5 10h14M9 13h.01M15 13h.01M8 19l-2 2M16 19l2 2'],
+['02','Port and vessel','Stockpile management, stevedoring, vessel chartering and laycan synchronisation.','M12 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM12 7v14M5 12a7 7 0 0 0 14 0M8 10h8'],
+['03','24/7 control tower','KPI tracking across mine, rail, port and vessel, with deviation management.','M3 12h4l3-7 4 14 3-7h4'],
+['04','Customer-Led Solutions','Ringfenced wagons, trains and slots: long-term security for your supply chain.','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6zM9 12l2 2 4-4'],
+['05','Pit-to-port integration','End-to-end design, from siding loading to overseas land-side arrangements.','M6 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM18 16a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM8 6h5a3.5 3.5 0 0 1 0 7h-2a3.5 3.5 0 0 0 0 7h5'],
+['06','Cross-border reach','Rail and port integration across SADC and the wider continent.','M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18']
+].map(([n, title, body, icon]) => ({ n, title, body, icon }));
+const strata = [['01','Siding design'],['02','Train loading'],['03','Rail channel'],['04','Port off-load'],['05','Stockpile and vessel'],['06','Customs and land-side']].map(([n, name]) => ({ n, name }));
+const families = this.FAM.map(([name, items]) => ({ name, items }));
+const go = (i) => () => this.goTo(i, true);
+return { tiles, strata, families, exp, setCv: this.setCv, setCv2: this.setCv2, p0: go(-1), p1: go(0), p2: go(1), p3: go(2), p4: go(3), p5: go(4), p6: go(5) };
+}
+}
+</script>
+</body>
+</html>

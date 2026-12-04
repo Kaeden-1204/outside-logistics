@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<title>Header · Ore Route</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<header style="background: #0A0D0B; border-bottom: 1px solid #1C231E; font-family: 'IBM Plex Sans', sans-serif; color: #F2F1EC">
+<div style="max-width: 1320px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap">
+<a href="FHome.dc.html" aria-label="Outside Logistics home" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #F2F1EC">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="0" y="0" width="24" height="36" fill="#8CC63F"></rect><path d="M2 0 A10 10 0 0 0 22 0 Z" fill="#0A0D0B"></path><rect x="26" y="0" width="10" height="36" fill="#8C958E"></rect></svg>
+<span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: Archivo, sans-serif; font-stretch: 112%; font-weight: 800; font-size: 17px; letter-spacing: 0.01em">OUTSIDE LOGISTICS</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.22em; color: #8C958E; margin-top: 5px">BUILDING AFRICA</span></span>
+</a>
+<nav aria-label="Main" style="display: flex; gap: 28px; margin-left: auto; flex-wrap: wrap">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="5">
+<a href="{{l.href}}" aria-current="{{l.current}}" style="color: {{l.color}}; text-decoration: none; font-size: 14px; font-weight: 500; padding: 12px 0">{{l.label}}</a>
+</sc-for>
+</nav>
+<a href="FContact.dc.html" style="background: #8CC63F; color: #0A0D0B; text-decoration: none; font-weight: 600; font-size: 14px; padding: 13px 20px; border-radius: 2px; display: inline-flex; align-items: center; gap: 10px">Start a project <span aria-hidden="true">→</span></a>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":"enum","options":["home","services","industries","about","contact"],"default":"home"},"$preview":{"width":1440,"height":73}}'>
+class Component extends DCLogic {
+renderVals() {
+const a = this.props.active ?? 'home';
+const defs = [['services','Services','AServices.dc.html'],['approach','Approach','FHome.dc.html#channel'],['industries','Industries','AIndustries.dc.html'],['about','About','AAbout.dc.html'],['contact','Contact','FContact.dc.html']];
+return { links: defs.map(([k,label,href]) => ({ label, href, current: a === k ? 'page' : undefined, color: a === k ? '#8CC63F' : '#C7CCC8' })) };
+}
+}
+</script>
+</body>
+</html>
